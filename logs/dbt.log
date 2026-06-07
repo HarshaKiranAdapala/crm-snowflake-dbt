@@ -1,0 +1,27 @@
+[0m21:46:27.924951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001740218CA90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001740653FF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000174064C8E50>]}
+
+
+============================== 21:46:27.953450 | 4f331ff5-228a-4ef4-809b-a13d17c8fa4f ==============================
+[0m21:46:27.953450 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:46:27.955450 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\harsh\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:47:21.688710 [debug] [MainThread]: Starter project path: C:\Users\harsh\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\dbt\include\starter_project
+[0m21:47:21.874527 [info ] [MainThread]: 
+Your new dbt project "crm_project_aws" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:47:21.876198 [info ] [MainThread]: Setting up your profile.
+[0m21:47:50.521859 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:47:50.524384 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:47:50.525385 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)

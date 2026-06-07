@@ -1,0 +1,801 @@
+product_id,product_name,category,subcategory,brand,unit_price,launch_date,is_active
+PROD0000001,HP Cookware Max White,Home & Kitchen,Cookware,HP,333.66,2024-02-17,True
+PROD0000002,Nike Bedding & Linens Pro White,Home & Kitchen,Bedding & Linens,Nike,42.98,2021-04-21,True
+PROD0000003,Fitbit Bath & Body Ultra White,Beauty & Personal Care,Bath & Body,Fitbit,211.29,2022-07-08,True
+PROD0000004,Canon Headphones Lite White,Electronics,Headphones,Canon,1065.2,2021-03-16,True
+PROD0000005,Adidas Cookware Essential Silver,Home & Kitchen,Cookware,Adidas,120.58,2023-05-21,True
+PROD0000006,Hasbro TVs & Displays Ultra Black,Electronics,TVs & Displays,Hasbro,325.19,2023-02-04,True
+PROD0000007,Dyson Educational Toys Pro Gray,Toys & Games,Educational Toys,Dyson,283.31,2021-04-11,True
+PROD0000008,Instant Pot Storage & Organization Ultra Silver,Home & Kitchen,Storage & Organization,Instant Pot,1040.45,2022-07-17,True
+PROD0000009,Casper Shoes Lite Gray,Fashion,Shoes,Casper,173.93,2023-10-31,True
+PROD0000010,HP Bags & Luggage Ultra Red,Fashion,Bags & Luggage,HP,201.89,2021-07-06,True
+PROD0000011,Dell Outdoor Play Max Green,Toys & Games,Outdoor Play,Dell,311.52,2020-03-06,True
+PROD0000012,Apple Self-Help Classic Gray,Books,Self-Help,Apple,34.8,2021-10-06,True
+PROD0000013,KitchenAid Organic Foods Ultra White,Grocery & Gourmet,Organic Foods,KitchenAid,73.33,2021-06-26,True
+PROD0000014,Hasbro Bath & Body Premium Blue,Beauty & Personal Care,Bath & Body,Hasbro,163.08,2022-05-27,False
+PROD0000015,LG Board Games Pro Green,Toys & Games,Board Games,LG,206.26,2020-04-06,True
+PROD0000016,Bose Jewelry Ultra Blue,Fashion,Jewelry,Bose,635.33,2020-05-10,False
+PROD0000017,Levi's Children's Books Classic Green,Books,Children's Books,Levi's,81.25,2020-01-24,True
+PROD0000018,IKEA Yoga & Pilates Ultra White,Sports & Outdoors,Yoga & Pilates,IKEA,176.21,2022-07-18,True
+PROD0000019,Dell Camping Pro Green,Sports & Outdoors,Camping,Dell,276.19,2023-07-04,True
+PROD0000020,Casper Makeup Classic Green,Beauty & Personal Care,Makeup,Casper,229.47,2022-12-22,True
+PROD0000021,Sony Dolls Lite Green,Toys & Games,Dolls,Sony,49.19,2024-07-10,True
+PROD0000022,Instant Pot Skincare Pro Black,Beauty & Personal Care,Skincare,Instant Pot,263.77,2024-02-07,False
+PROD0000023,Hasbro Storage & Organization Max Gray,Home & Kitchen,Storage & Organization,Hasbro,920.17,2022-08-31,True
+PROD0000024,Belkin Camping Max Blue,Sports & Outdoors,Camping,Belkin,913.82,2024-03-26,True
+PROD0000025,GoPro Cycling Ultra Blue,Sports & Outdoors,Cycling,GoPro,978.32,2022-07-13,True
+PROD0000026,Apple Makeup Classic Blue,Beauty & Personal Care,Makeup,Apple,103.41,2021-04-16,True
+PROD0000027,Canon Laptops Max Black,Electronics,Laptops,Canon,1583.29,2020-03-05,True
+PROD0000028,Instant Pot Bedding & Linens Ultra White,Home & Kitchen,Bedding & Linens,Instant Pot,337.78,2023-01-09,True
+PROD0000029,Logitech Beverages Ultra White,Grocery & Gourmet,Beverages,Logitech,38.89,2020-07-12,True
+PROD0000030,Nike Self-Help Essential Gray,Books,Self-Help,Nike,64.02,2020-04-20,True
+PROD0000031,HP Cameras Essential Black,Electronics,Cameras,HP,858.17,2021-05-24,True
+PROD0000032,Levi's Oral Care Max Silver,Beauty & Personal Care,Oral Care,Levi's,44.63,2022-08-05,True
+PROD0000033,Logitech Home Decor Classic Black,Home & Kitchen,Home Decor,Logitech,1034.31,2020-04-13,True
+PROD0000034,Belkin Storage & Organization Ultra Red,Home & Kitchen,Storage & Organization,Belkin,287.47,2022-09-12,True
+PROD0000035,Bose Fiction Ultra Silver,Books,Fiction,Bose,59.33,2024-05-24,False
+PROD0000036,Canon Cycling Essential Blue,Sports & Outdoors,Cycling,Canon,1436.4,2023-09-17,False
+PROD0000037,Philips Women's Clothing Pro Blue,Fashion,Women's Clothing,Philips,180.42,2024-02-15,True
+PROD0000038,Samsung Action Figures Classic Green,Toys & Games,Action Figures,Samsung,235.75,2022-12-23,True
+PROD0000039,Belkin Laptops Classic Black,Electronics,Laptops,Belkin,476.78,2023-10-14,True
+PROD0000040,KitchenAid Fiction Classic Blue,Books,Fiction,KitchenAid,87.17,2020-03-22,True
+PROD0000041,LEGO Comics & Graphic Novels Lite Silver,Books,Comics & Graphic Novels,LEGO,86.52,2021-02-22,True
+PROD0000042,Adidas Hair Care Premium Silver,Beauty & Personal Care,Hair Care,Adidas,41.87,2022-07-25,True
+PROD0000043,Levi's Cookware Classic Black,Home & Kitchen,Cookware,Levi's,747.29,2020-05-30,True
+PROD0000044,Cuisinart Outdoor Gear Pro White,Sports & Outdoors,Outdoor Gear,Cuisinart,530.02,2022-01-26,True
+PROD0000045,Anker Accessories Lite Blue,Fashion,Accessories,Anker,438.23,2024-07-10,True
+PROD0000046,Amazon Basics Yoga & Pilates Max Silver,Sports & Outdoors,Yoga & Pilates,Amazon Basics,1409.01,2020-08-24,True
+PROD0000047,Philips Shoes Premium Silver,Fashion,Shoes,Philips,487.03,2021-02-20,True
+PROD0000048,KitchenAid Pantry Staples Pro Black,Grocery & Gourmet,Pantry Staples,KitchenAid,72.84,2023-07-23,False
+PROD0000049,Sony Fitness Equipment Max Gray,Sports & Outdoors,Fitness Equipment,Sony,507.0,2021-06-20,True
+PROD0000050,Canon International Foods Pro Black,Grocery & Gourmet,International Foods,Canon,35.36,2020-06-03,True
+PROD0000051,LEGO Tablets Ultra White,Electronics,Tablets,LEGO,1388.02,2020-03-26,True
+PROD0000052,Belkin Outdoor Play Lite White,Toys & Games,Outdoor Play,Belkin,20.76,2023-10-28,True
+PROD0000053,Dell Furniture Essential Red,Home & Kitchen,Furniture,Dell,674.06,2023-06-25,True
+PROD0000054,Logitech Makeup Ultra Black,Beauty & Personal Care,Makeup,Logitech,243.8,2021-01-02,True
+PROD0000055,GoPro Textbooks Essential White,Books,Textbooks,GoPro,130.15,2021-06-30,True
+PROD0000056,Belkin Home Decor Ultra White,Home & Kitchen,Home Decor,Belkin,51.28,2021-02-12,False
+PROD0000057,Anker Puzzles Max White,Toys & Games,Puzzles,Anker,319.16,2020-02-18,True
+PROD0000058,Ninja Self-Help Essential Silver,Books,Self-Help,Ninja,130.2,2021-12-20,False
+PROD0000059,Amazon Basics Action Figures Lite White,Toys & Games,Action Figures,Amazon Basics,351.43,2023-04-04,True
+PROD0000060,Mattel Laptops Premium Green,Electronics,Laptops,Mattel,1094.89,2021-10-04,False
+PROD0000061,KitchenAid Home Decor Lite Black,Home & Kitchen,Home Decor,KitchenAid,694.02,2023-12-22,False
+PROD0000062,Casper Wireless Earbuds Premium Silver,Electronics,Wireless Earbuds,Casper,1086.77,2023-06-30,True
+PROD0000063,KitchenAid Kitchen Tools Lite Gray,Home & Kitchen,Kitchen Tools,KitchenAid,363.89,2022-04-16,True
+PROD0000064,Philips Comics & Graphic Novels Max Red,Books,Comics & Graphic Novels,Philips,84.94,2023-09-23,False
+PROD0000065,LEGO Bags & Luggage Classic Green,Fashion,Bags & Luggage,LEGO,246.35,2020-01-01,True
+PROD0000066,Nike Outdoor Gear Classic Gray,Sports & Outdoors,Outdoor Gear,Nike,1180.78,2021-10-21,False
+PROD0000067,GoPro Organic Foods Ultra Green,Grocery & Gourmet,Organic Foods,GoPro,18.67,2024-06-18,True
+PROD0000068,L'Oreal Furniture Classic Silver,Home & Kitchen,Furniture,L'Oreal,798.31,2020-07-10,True
+PROD0000069,Logitech Outdoor Gear Pro Black,Sports & Outdoors,Outdoor Gear,Logitech,306.7,2021-05-16,False
+PROD0000070,Nike Home Decor Classic White,Home & Kitchen,Home Decor,Nike,1063.93,2024-01-11,False
+PROD0000071,Instant Pot Organic Foods Premium Black,Grocery & Gourmet,Organic Foods,Instant Pot,13.51,2024-03-17,True
+PROD0000072,Bose Non-Fiction Premium Blue,Books,Non-Fiction,Bose,121.4,2022-08-09,True
+PROD0000073,Levi's Skincare Ultra Gray,Beauty & Personal Care,Skincare,Levi's,42.6,2022-12-23,True
+PROD0000074,Anker International Foods Classic Red,Grocery & Gourmet,International Foods,Anker,58.1,2024-08-28,False
+PROD0000075,Belkin Jewelry Lite Green,Fashion,Jewelry,Belkin,383.94,2021-05-21,True
+PROD0000076,Instant Pot Coffee & Tea Pro Gray,Grocery & Gourmet,Coffee & Tea,Instant Pot,23.42,2021-08-08,True
+PROD0000077,IKEA Team Sports Pro White,Sports & Outdoors,Team Sports,IKEA,1340.61,2020-11-04,True
+PROD0000078,LG Comics & Graphic Novels Pro Red,Books,Comics & Graphic Novels,LG,107.14,2022-04-14,True
+PROD0000079,Samsung Organic Foods Ultra Red,Grocery & Gourmet,Organic Foods,Samsung,18.13,2024-04-25,True
+PROD0000080,Sony Business Lite Green,Books,Business,Sony,141.64,2022-03-09,False
+PROD0000081,Instant Pot Fragrances Ultra Black,Beauty & Personal Care,Fragrances,Instant Pot,84.06,2022-03-07,True
+PROD0000082,Bose Comics & Graphic Novels Max Blue,Books,Comics & Graphic Novels,Bose,126.71,2022-12-29,True
+PROD0000083,LEGO Children's Books Pro Gray,Books,Children's Books,LEGO,100.8,2022-05-27,True
+PROD0000084,Samsung Beverages Lite White,Grocery & Gourmet,Beverages,Samsung,22.29,2022-07-20,True
+PROD0000085,KitchenAid Outdoor Play Essential Green,Toys & Games,Outdoor Play,KitchenAid,154.75,2022-05-13,True
+PROD0000086,Sony Home Decor Pro Silver,Home & Kitchen,Home Decor,Sony,900.08,2021-04-04,True
+PROD0000087,Instant Pot Smartphones Pro Blue,Electronics,Smartphones,Instant Pot,510.41,2020-11-08,True
+PROD0000088,GoPro Accessories Max Red,Fashion,Accessories,GoPro,98.6,2023-12-03,True
+PROD0000089,Mattel Board Games Premium Gray,Toys & Games,Board Games,Mattel,244.86,2020-08-22,True
+PROD0000090,LEGO Fitness Equipment Lite Blue,Sports & Outdoors,Fitness Equipment,LEGO,48.26,2023-10-19,False
+PROD0000091,Dyson Comics & Graphic Novels Premium Green,Books,Comics & Graphic Novels,Dyson,15.1,2023-07-08,True
+PROD0000092,Dell Kitchen Tools Premium Blue,Home & Kitchen,Kitchen Tools,Dell,365.39,2024-07-07,True
+PROD0000093,Hasbro Tablets Lite Black,Electronics,Tablets,Hasbro,1079.52,2022-11-02,True
+PROD0000094,Anker Cameras Ultra Silver,Electronics,Cameras,Anker,1233.15,2023-07-25,False
+PROD0000095,Bose Accessories Premium Silver,Fashion,Accessories,Bose,589.17,2023-06-15,False
+PROD0000096,Anker Organic Foods Lite Silver,Grocery & Gourmet,Organic Foods,Anker,59.02,2024-10-10,True
+PROD0000097,KitchenAid Furniture Essential Red,Home & Kitchen,Furniture,KitchenAid,543.71,2023-03-13,False
+PROD0000098,Maybelline Action Figures Max Red,Toys & Games,Action Figures,Maybelline,341.13,2021-03-10,True
+PROD0000099,Ninja Team Sports Premium Silver,Sports & Outdoors,Team Sports,Ninja,1321.68,2023-02-12,True
+PROD0000100,Instant Pot Skincare Ultra Blue,Beauty & Personal Care,Skincare,Instant Pot,216.86,2024-04-01,True
+PROD0000101,Canon Coffee & Tea Essential Black,Grocery & Gourmet,Coffee & Tea,Canon,40.28,2020-07-09,True
+PROD0000102,Canon Fragrances Premium Blue,Beauty & Personal Care,Fragrances,Canon,75.26,2022-01-25,False
+PROD0000103,HP Dolls Lite Gray,Toys & Games,Dolls,HP,222.4,2022-07-18,True
+PROD0000104,Instant Pot Team Sports Max Silver,Sports & Outdoors,Team Sports,Instant Pot,189.78,2020-09-01,True
+PROD0000105,HP Makeup Premium Blue,Beauty & Personal Care,Makeup,HP,146.81,2024-04-05,True
+PROD0000106,Dyson Storage & Organization Lite White,Home & Kitchen,Storage & Organization,Dyson,359.01,2021-09-11,True
+PROD0000107,Samsung Shoes Classic Silver,Fashion,Shoes,Samsung,779.64,2023-11-29,True
+PROD0000108,Belkin Snacks Lite Red,Grocery & Gourmet,Snacks,Belkin,2.96,2022-09-07,False
+PROD0000109,Samsung Board Games Essential Red,Toys & Games,Board Games,Samsung,104.73,2020-08-21,True
+PROD0000110,Apple Business Premium Black,Books,Business,Apple,88.25,2020-11-06,True
+PROD0000111,Instant Pot Fitness Equipment Essential Red,Sports & Outdoors,Fitness Equipment,Instant Pot,186.49,2023-05-26,True
+PROD0000112,Cuisinart Business Essential Blue,Books,Business,Cuisinart,68.64,2022-05-28,True
+PROD0000113,Dell Laptops Max Silver,Electronics,Laptops,Dell,531.35,2023-09-14,True
+PROD0000114,Bose Women's Clothing Max Black,Fashion,Women's Clothing,Bose,445.18,2022-04-16,False
+PROD0000115,Samsung Pantry Staples Premium Silver,Grocery & Gourmet,Pantry Staples,Samsung,20.06,2023-12-10,False
+PROD0000116,Instant Pot Kitchen Tools Essential Green,Home & Kitchen,Kitchen Tools,Instant Pot,1109.07,2023-07-04,True
+PROD0000117,Hasbro Fiction Max Silver,Books,Fiction,Hasbro,36.82,2024-08-19,True
+PROD0000118,Bose Cookware Classic Gray,Home & Kitchen,Cookware,Bose,952.19,2024-08-15,True
+PROD0000119,Levi's Snacks Premium Red,Grocery & Gourmet,Snacks,Levi's,55.72,2021-07-11,False
+PROD0000120,Mattel Snacks Ultra Gray,Grocery & Gourmet,Snacks,Mattel,5.11,2021-10-22,True
+PROD0000121,Instant Pot Laptops Essential Green,Electronics,Laptops,Instant Pot,2405.35,2023-03-24,True
+PROD0000122,Samsung Camping Max Red,Sports & Outdoors,Camping,Samsung,1147.03,2022-11-28,False
+PROD0000123,LEGO Outdoor Gear Essential Red,Sports & Outdoors,Outdoor Gear,LEGO,659.47,2020-07-05,False
+PROD0000124,IKEA Dolls Pro Green,Toys & Games,Dolls,IKEA,131.82,2020-11-25,True
+PROD0000125,Maybelline Comics & Graphic Novels Ultra Green,Books,Comics & Graphic Novels,Maybelline,46.08,2024-04-06,True
+PROD0000126,IKEA Snacks Pro Green,Grocery & Gourmet,Snacks,IKEA,21.69,2022-04-07,True
+PROD0000127,Samsung Organic Foods Lite Blue,Grocery & Gourmet,Organic Foods,Samsung,16.63,2024-03-29,False
+PROD0000128,Dyson Snacks Max Silver,Grocery & Gourmet,Snacks,Dyson,22.83,2022-06-16,False
+PROD0000129,Fitbit Cookware Max Gray,Home & Kitchen,Cookware,Fitbit,732.6,2020-11-20,True
+PROD0000130,Apple Cameras Essential Black,Electronics,Cameras,Apple,573.38,2022-08-03,True
+PROD0000131,Cuisinart Accessories Classic Gray,Fashion,Accessories,Cuisinart,575.55,2021-07-13,False
+PROD0000132,Instant Pot Organic Foods Max Red,Grocery & Gourmet,Organic Foods,Instant Pot,37.63,2021-01-25,True
+PROD0000133,Dell Furniture Ultra Silver,Home & Kitchen,Furniture,Dell,949.06,2024-06-01,True
+PROD0000134,HP Smart Watches Classic Blue,Electronics,Smart Watches,HP,756.91,2023-09-13,False
+PROD0000135,Hasbro Accessories Lite Blue,Fashion,Accessories,Hasbro,391.6,2024-04-11,False
+PROD0000136,Belkin Pantry Staples Premium White,Grocery & Gourmet,Pantry Staples,Belkin,16.71,2023-03-17,False
+PROD0000137,Samsung Fragrances Ultra Gray,Beauty & Personal Care,Fragrances,Samsung,97.5,2024-07-19,False
+PROD0000138,Logitech Comics & Graphic Novels Max Red,Books,Comics & Graphic Novels,Logitech,123.83,2020-03-16,True
+PROD0000139,Amazon Basics Outdoor Play Ultra Black,Toys & Games,Outdoor Play,Amazon Basics,350.31,2022-12-13,False
+PROD0000140,Nike Headphones Max Black,Electronics,Headphones,Nike,2179.27,2022-08-19,True
+PROD0000141,Canon Educational Toys Pro Green,Toys & Games,Educational Toys,Canon,162.01,2021-11-03,False
+PROD0000142,Canon Building Sets Ultra Green,Toys & Games,Building Sets,Canon,355.54,2023-01-13,True
+PROD0000143,Fitbit Small Appliances Lite White,Home & Kitchen,Small Appliances,Fitbit,822.86,2024-03-09,True
+PROD0000144,Dell Fiction Essential Black,Books,Fiction,Dell,96.53,2022-06-27,True
+PROD0000145,Samsung Fitness Equipment Pro Silver,Sports & Outdoors,Fitness Equipment,Samsung,493.32,2022-01-04,True
+PROD0000146,Instant Pot Non-Fiction Classic Gray,Books,Non-Fiction,Instant Pot,81.55,2024-06-11,True
+PROD0000147,Apple Women's Clothing Ultra Blue,Fashion,Women's Clothing,Apple,490.72,2023-10-31,True
+PROD0000148,LG International Foods Premium Silver,Grocery & Gourmet,International Foods,LG,20.11,2022-07-30,True
+PROD0000149,KitchenAid TVs & Displays Classic White,Electronics,TVs & Displays,KitchenAid,729.76,2020-05-31,False
+PROD0000150,Philips Educational Toys Ultra Gray,Toys & Games,Educational Toys,Philips,257.38,2021-05-27,False
+PROD0000151,Adidas Outdoor Gear Pro White,Sports & Outdoors,Outdoor Gear,Adidas,1281.47,2022-02-20,True
+PROD0000152,Philips Yoga & Pilates Essential Gray,Sports & Outdoors,Yoga & Pilates,Philips,42.69,2022-03-21,True
+PROD0000153,Cuisinart Smartphones Ultra Green,Electronics,Smartphones,Cuisinart,1521.92,2021-08-09,True
+PROD0000154,Fitbit Board Games Lite Gray,Toys & Games,Board Games,Fitbit,80.1,2024-03-27,True
+PROD0000155,Fitbit Kitchen Tools Essential Red,Home & Kitchen,Kitchen Tools,Fitbit,52.11,2020-03-09,True
+PROD0000156,Cuisinart Men's Clothing Premium Red,Fashion,Men's Clothing,Cuisinart,241.73,2020-12-25,True
+PROD0000157,Hasbro Watches Lite Blue,Fashion,Watches,Hasbro,702.16,2022-10-24,True
+PROD0000158,Cuisinart Shoes Ultra Green,Fashion,Shoes,Cuisinart,661.15,2021-08-27,True
+PROD0000159,Apple Home Decor Max Green,Home & Kitchen,Home Decor,Apple,173.2,2023-10-17,False
+PROD0000160,Logitech Action Figures Lite Blue,Toys & Games,Action Figures,Logitech,160.86,2020-09-10,False
+PROD0000161,HP Building Sets Classic Red,Toys & Games,Building Sets,HP,270.57,2024-08-11,True
+PROD0000162,Instant Pot Kitchen Tools Classic Blue,Home & Kitchen,Kitchen Tools,Instant Pot,568.41,2021-11-02,True
+PROD0000163,Anker Kitchen Tools Premium Silver,Home & Kitchen,Kitchen Tools,Anker,559.8,2023-08-22,False
+PROD0000164,Samsung Small Appliances Lite Red,Home & Kitchen,Small Appliances,Samsung,1135.78,2020-08-25,True
+PROD0000165,LG Oral Care Lite Gray,Beauty & Personal Care,Oral Care,LG,118.43,2024-03-01,False
+PROD0000166,Fitbit Accessories Ultra Blue,Fashion,Accessories,Fitbit,86.43,2022-04-15,True
+PROD0000167,Dyson Tablets Max Green,Electronics,Tablets,Dyson,1116.81,2022-01-12,True
+PROD0000168,KitchenAid Educational Toys Lite Black,Toys & Games,Educational Toys,KitchenAid,391.25,2022-03-26,True
+PROD0000169,Belkin Skincare Pro Gray,Beauty & Personal Care,Skincare,Belkin,247.78,2021-03-10,True
+PROD0000170,Instant Pot Tablets Essential Blue,Electronics,Tablets,Instant Pot,2472.22,2021-02-24,True
+PROD0000171,Dyson Oral Care Max Silver,Beauty & Personal Care,Oral Care,Dyson,244.48,2024-05-04,True
+PROD0000172,Belkin Smart Watches Max Blue,Electronics,Smart Watches,Belkin,2460.31,2021-05-28,True
+PROD0000173,Belkin Kitchen Tools Pro Silver,Home & Kitchen,Kitchen Tools,Belkin,35.81,2024-06-05,True
+PROD0000174,Bose Action Figures Max Gray,Toys & Games,Action Figures,Bose,109.82,2022-05-12,True
+PROD0000175,Levi's Home Decor Classic Blue,Home & Kitchen,Home Decor,Levi's,934.73,2020-08-11,False
+PROD0000176,Samsung Oral Care Essential Gray,Beauty & Personal Care,Oral Care,Samsung,218.99,2022-12-03,True
+PROD0000177,Sony Coffee & Tea Ultra Green,Grocery & Gourmet,Coffee & Tea,Sony,6.74,2022-04-02,False
+PROD0000178,Canon Home Decor Pro Black,Home & Kitchen,Home Decor,Canon,1092.09,2021-10-21,True
+PROD0000179,Ninja Small Appliances Classic Blue,Home & Kitchen,Small Appliances,Ninja,751.06,2023-12-29,True
+PROD0000180,L'Oreal Children's Books Classic Blue,Books,Children's Books,L'Oreal,47.06,2022-05-31,True
+PROD0000181,Fitbit Storage & Organization Essential Blue,Home & Kitchen,Storage & Organization,Fitbit,782.85,2024-01-16,True
+PROD0000182,KitchenAid Business Lite Green,Books,Business,KitchenAid,37.36,2022-07-17,False
+PROD0000183,Amazon Basics Comics & Graphic Novels Lite Gray,Books,Comics & Graphic Novels,Amazon Basics,49.63,2021-06-06,True
+PROD0000184,Cuisinart Jewelry Pro Green,Fashion,Jewelry,Cuisinart,383.62,2020-06-23,True
+PROD0000185,HP Fiction Essential White,Books,Fiction,HP,111.86,2023-02-13,True
+PROD0000186,Amazon Basics Building Sets Essential Gray,Toys & Games,Building Sets,Amazon Basics,167.27,2024-03-16,False
+PROD0000187,Mattel Smart Watches Pro Blue,Electronics,Smart Watches,Mattel,791.44,2022-11-05,True
+PROD0000188,Maybelline Jewelry Pro Silver,Fashion,Jewelry,Maybelline,185.6,2024-09-27,True
+PROD0000189,Ninja Storage & Organization Essential Red,Home & Kitchen,Storage & Organization,Ninja,691.05,2024-09-26,True
+PROD0000190,Bose Fitness Equipment Essential Silver,Sports & Outdoors,Fitness Equipment,Bose,417.17,2021-11-26,True
+PROD0000191,Belkin Headphones Premium Red,Electronics,Headphones,Belkin,370.98,2020-05-22,True
+PROD0000192,HP Laptops Ultra Red,Electronics,Laptops,HP,1333.25,2022-07-18,True
+PROD0000193,Philips Shoes Essential Blue,Fashion,Shoes,Philips,579.5,2023-05-06,True
+PROD0000194,Bose Headphones Pro Gray,Electronics,Headphones,Bose,1889.77,2020-06-16,True
+PROD0000195,Nike Coffee & Tea Ultra Red,Grocery & Gourmet,Coffee & Tea,Nike,39.88,2021-07-13,True
+PROD0000196,Nike Furniture Premium Gray,Home & Kitchen,Furniture,Nike,137.51,2023-04-29,False
+PROD0000197,Instant Pot Fitness Equipment Classic Black,Sports & Outdoors,Fitness Equipment,Instant Pot,598.94,2020-01-16,True
+PROD0000198,Dell Outdoor Gear Lite Silver,Sports & Outdoors,Outdoor Gear,Dell,214.48,2021-11-02,True
+PROD0000199,HP TVs & Displays Max Red,Electronics,TVs & Displays,HP,1085.18,2022-12-26,True
+PROD0000200,Adidas Action Figures Pro Red,Toys & Games,Action Figures,Adidas,345.4,2020-02-08,False
+PROD0000201,IKEA Storage & Organization Classic Red,Home & Kitchen,Storage & Organization,IKEA,693.03,2023-12-24,False
+PROD0000202,Adidas Fitness Equipment Lite White,Sports & Outdoors,Fitness Equipment,Adidas,41.08,2024-06-29,False
+PROD0000203,Nike Action Figures Max Red,Toys & Games,Action Figures,Nike,338.57,2023-04-21,False
+PROD0000204,Belkin Home Decor Lite White,Home & Kitchen,Home Decor,Belkin,375.78,2021-11-13,True
+PROD0000205,Fitbit Bedding & Linens Classic White,Home & Kitchen,Bedding & Linens,Fitbit,141.26,2024-05-08,True
+PROD0000206,Anker Building Sets Max White,Toys & Games,Building Sets,Anker,259.95,2020-07-29,True
+PROD0000207,Bose Outdoor Gear Essential Green,Sports & Outdoors,Outdoor Gear,Bose,907.57,2023-09-04,True
+PROD0000208,Fitbit Watches Essential Blue,Fashion,Watches,Fitbit,399.34,2024-04-05,False
+PROD0000209,Fitbit Outdoor Play Ultra Black,Toys & Games,Outdoor Play,Fitbit,129.87,2022-08-18,False
+PROD0000210,LEGO Team Sports Classic Black,Sports & Outdoors,Team Sports,LEGO,93.7,2021-09-27,False
+PROD0000211,Samsung Snacks Lite Black,Grocery & Gourmet,Snacks,Samsung,30.76,2023-08-13,True
+PROD0000212,LEGO Business Essential Gray,Books,Business,LEGO,84.93,2020-03-25,False
+PROD0000213,Mattel Hair Care Max Black,Beauty & Personal Care,Hair Care,Mattel,144.26,2022-07-11,True
+PROD0000214,Apple Building Sets Max Black,Toys & Games,Building Sets,Apple,204.3,2021-05-22,False
+PROD0000215,L'Oreal International Foods Lite Silver,Grocery & Gourmet,International Foods,L'Oreal,49.56,2021-08-02,False
+PROD0000216,IKEA Textbooks Pro Green,Books,Textbooks,IKEA,103.12,2023-07-16,True
+PROD0000217,Amazon Basics Furniture Ultra Silver,Home & Kitchen,Furniture,Amazon Basics,671.77,2021-05-31,True
+PROD0000218,LEGO Action Figures Lite Silver,Toys & Games,Action Figures,LEGO,267.13,2023-09-05,False
+PROD0000219,Canon Bags & Luggage Lite Blue,Fashion,Bags & Luggage,Canon,750.9,2022-02-10,True
+PROD0000220,Canon Jewelry Premium Gray,Fashion,Jewelry,Canon,664.54,2022-12-14,True
+PROD0000221,Casper Children's Books Lite White,Books,Children's Books,Casper,6.66,2021-03-14,True
+PROD0000222,Instant Pot Beverages Max Black,Grocery & Gourmet,Beverages,Instant Pot,80.0,2021-08-28,True
+PROD0000223,KitchenAid Tablets Max Blue,Electronics,Tablets,KitchenAid,1919.27,2022-02-10,True
+PROD0000224,Anker Women's Clothing Classic Green,Fashion,Women's Clothing,Anker,556.73,2020-12-05,False
+PROD0000225,Casper Cameras Max Red,Electronics,Cameras,Casper,1695.76,2023-06-04,True
+PROD0000226,Hasbro Beverages Essential Green,Grocery & Gourmet,Beverages,Hasbro,20.66,2022-08-18,True
+PROD0000227,LEGO Building Sets Ultra Green,Toys & Games,Building Sets,LEGO,393.85,2021-07-31,False
+PROD0000228,Anker Non-Fiction Classic White,Books,Non-Fiction,Anker,33.16,2024-11-22,True
+PROD0000229,Belkin TVs & Displays Pro Gray,Electronics,TVs & Displays,Belkin,937.46,2024-09-28,True
+PROD0000230,Dell Fitness Equipment Ultra Blue,Sports & Outdoors,Fitness Equipment,Dell,248.87,2020-10-28,False
+PROD0000231,Anker Small Appliances Lite Black,Home & Kitchen,Small Appliances,Anker,544.1,2022-04-29,True
+PROD0000232,Casper Children's Books Pro Silver,Books,Children's Books,Casper,38.42,2021-04-04,True
+PROD0000233,Anker Action Figures Lite Green,Toys & Games,Action Figures,Anker,287.31,2020-10-26,True
+PROD0000234,Cuisinart Smart Watches Premium Green,Electronics,Smart Watches,Cuisinart,2076.96,2020-10-11,False
+PROD0000235,Sony International Foods Pro Silver,Grocery & Gourmet,International Foods,Sony,72.66,2021-03-17,True
+PROD0000236,Dell Fiction Lite Black,Books,Fiction,Dell,46.06,2020-04-07,True
+PROD0000237,Logitech Comics & Graphic Novels Pro Black,Books,Comics & Graphic Novels,Logitech,94.93,2024-09-09,False
+PROD0000238,Canon Wireless Earbuds Ultra Black,Electronics,Wireless Earbuds,Canon,371.79,2023-06-13,True
+PROD0000239,Nike Oral Care Premium Black,Beauty & Personal Care,Oral Care,Nike,58.63,2022-12-08,True
+PROD0000240,Hasbro Bedding & Linens Classic Blue,Home & Kitchen,Bedding & Linens,Hasbro,611.26,2020-02-11,False
+PROD0000241,Fitbit Snacks Lite Silver,Grocery & Gourmet,Snacks,Fitbit,32.18,2024-03-10,True
+PROD0000242,Apple Outdoor Play Premium Gray,Toys & Games,Outdoor Play,Apple,141.2,2023-07-10,True
+PROD0000243,Samsung Board Games Lite Green,Toys & Games,Board Games,Samsung,144.16,2023-08-09,True
+PROD0000244,Maybelline Coffee & Tea Essential White,Grocery & Gourmet,Coffee & Tea,Maybelline,51.28,2020-05-09,False
+PROD0000245,Dyson Smart Watches Max Black,Electronics,Smart Watches,Dyson,123.86,2021-10-08,True
+PROD0000246,Hasbro Textbooks Pro Green,Books,Textbooks,Hasbro,73.12,2023-08-17,True
+PROD0000247,Belkin Team Sports Essential Gray,Sports & Outdoors,Team Sports,Belkin,1173.45,2021-11-10,True
+PROD0000248,Casper Storage & Organization Ultra Gray,Home & Kitchen,Storage & Organization,Casper,527.16,2022-06-19,False
+PROD0000249,Maybelline Board Games Lite Green,Toys & Games,Board Games,Maybelline,278.37,2022-11-29,True
+PROD0000250,Nike Kitchen Tools Classic Green,Home & Kitchen,Kitchen Tools,Nike,99.32,2021-01-04,True
+PROD0000251,Apple Action Figures Lite Silver,Toys & Games,Action Figures,Apple,134.53,2022-07-02,False
+PROD0000252,Levi's Jewelry Pro Gray,Fashion,Jewelry,Levi's,286.43,2024-11-16,True
+PROD0000253,Fitbit Self-Help Pro Black,Books,Self-Help,Fitbit,147.08,2023-10-06,False
+PROD0000254,Logitech Educational Toys Max Black,Toys & Games,Educational Toys,Logitech,301.21,2020-10-19,False
+PROD0000255,Apple Headphones Premium Silver,Electronics,Headphones,Apple,601.45,2022-01-11,False
+PROD0000256,GoPro Headphones Lite Silver,Electronics,Headphones,GoPro,1133.06,2022-06-28,True
+PROD0000257,Casper Bags & Luggage Premium Silver,Fashion,Bags & Luggage,Casper,323.24,2021-05-26,True
+PROD0000258,Maybelline Headphones Classic Black,Electronics,Headphones,Maybelline,1301.6,2021-06-20,True
+PROD0000259,Mattel Beverages Ultra White,Grocery & Gourmet,Beverages,Mattel,24.27,2020-09-08,True
+PROD0000260,Bose Home Decor Ultra Black,Home & Kitchen,Home Decor,Bose,1078.92,2024-07-17,True
+PROD0000261,Apple Building Sets Lite Silver,Toys & Games,Building Sets,Apple,222.25,2024-10-09,True
+PROD0000262,Casper Watches Pro White,Fashion,Watches,Casper,410.93,2024-06-10,True
+PROD0000263,Sony Fragrances Classic Silver,Beauty & Personal Care,Fragrances,Sony,110.19,2022-08-15,True
+PROD0000264,Philips Cookware Premium Gray,Home & Kitchen,Cookware,Philips,480.8,2022-09-07,False
+PROD0000265,LEGO Textbooks Lite Gray,Books,Textbooks,LEGO,14.77,2020-05-31,False
+PROD0000266,L'Oreal Coffee & Tea Essential Green,Grocery & Gourmet,Coffee & Tea,L'Oreal,28.87,2023-02-03,True
+PROD0000267,L'Oreal Accessories Pro Green,Fashion,Accessories,L'Oreal,729.28,2020-09-11,True
+PROD0000268,Bose Outdoor Gear Premium White,Sports & Outdoors,Outdoor Gear,Bose,490.76,2021-12-09,True
+PROD0000269,Dyson Furniture Classic Silver,Home & Kitchen,Furniture,Dyson,763.89,2020-09-13,True
+PROD0000270,Fitbit Bedding & Linens Classic White,Home & Kitchen,Bedding & Linens,Fitbit,206.52,2020-12-16,True
+PROD0000271,Apple Smartphones Premium Green,Electronics,Smartphones,Apple,127.97,2023-03-27,True
+PROD0000272,Nike Oral Care Pro Red,Beauty & Personal Care,Oral Care,Nike,186.58,2024-12-25,True
+PROD0000273,Instant Pot Cycling Premium Red,Sports & Outdoors,Cycling,Instant Pot,1208.99,2021-09-01,False
+PROD0000274,Samsung Kitchen Tools Ultra Red,Home & Kitchen,Kitchen Tools,Samsung,193.91,2022-08-09,True
+PROD0000275,LG Educational Toys Premium Silver,Toys & Games,Educational Toys,LG,128.47,2024-02-12,True
+PROD0000276,Dell Non-Fiction Classic Black,Books,Non-Fiction,Dell,58.1,2021-10-15,True
+PROD0000277,Ninja Snacks Max Black,Grocery & Gourmet,Snacks,Ninja,37.07,2020-04-13,True
+PROD0000278,Mattel Textbooks Essential White,Books,Textbooks,Mattel,65.05,2024-07-24,True
+PROD0000279,Dell Board Games Classic Red,Toys & Games,Board Games,Dell,67.94,2022-10-18,True
+PROD0000280,Apple Snacks Classic Red,Grocery & Gourmet,Snacks,Apple,75.73,2021-05-08,True
+PROD0000281,Samsung Action Figures Classic Green,Toys & Games,Action Figures,Samsung,116.14,2023-09-01,False
+PROD0000282,Sony Camping Ultra White,Sports & Outdoors,Camping,Sony,1272.29,2024-12-12,True
+PROD0000283,Adidas Outdoor Play Ultra Black,Toys & Games,Outdoor Play,Adidas,149.55,2023-03-13,True
+PROD0000284,Philips Educational Toys Classic Red,Toys & Games,Educational Toys,Philips,34.05,2024-04-14,True
+PROD0000285,Amazon Basics Small Appliances Essential Silver,Home & Kitchen,Small Appliances,Amazon Basics,475.71,2023-02-16,True
+PROD0000286,Mattel Women's Clothing Classic Black,Fashion,Women's Clothing,Mattel,411.23,2020-04-02,True
+PROD0000287,IKEA Jewelry Classic Red,Fashion,Jewelry,IKEA,644.74,2020-11-01,True
+PROD0000288,IKEA Educational Toys Classic Gray,Toys & Games,Educational Toys,IKEA,69.19,2024-09-21,True
+PROD0000289,Anker Educational Toys Ultra Gray,Toys & Games,Educational Toys,Anker,206.34,2023-02-26,True
+PROD0000290,Casper Snacks Pro Red,Grocery & Gourmet,Snacks,Casper,27.84,2023-04-10,True
+PROD0000291,Ninja TVs & Displays Essential Green,Electronics,TVs & Displays,Ninja,2418.17,2023-03-30,True
+PROD0000292,Bose TVs & Displays Premium Blue,Electronics,TVs & Displays,Bose,1317.72,2024-05-05,False
+PROD0000293,GoPro Watches Classic Gray,Fashion,Watches,GoPro,199.82,2020-08-13,True
+PROD0000294,IKEA TVs & Displays Ultra Gray,Electronics,TVs & Displays,IKEA,1055.67,2021-02-21,False
+PROD0000295,HP Coffee & Tea Max Blue,Grocery & Gourmet,Coffee & Tea,HP,6.86,2021-02-28,True
+PROD0000296,Adidas International Foods Max Red,Grocery & Gourmet,International Foods,Adidas,26.47,2022-12-27,True
+PROD0000297,Dell Building Sets Premium Gray,Toys & Games,Building Sets,Dell,347.72,2024-07-03,True
+PROD0000298,Instant Pot Beverages Lite White,Grocery & Gourmet,Beverages,Instant Pot,23.76,2021-09-01,True
+PROD0000299,Canon Bath & Body Ultra Silver,Beauty & Personal Care,Bath & Body,Canon,148.23,2023-02-21,True
+PROD0000300,LEGO Fitness Equipment Ultra Red,Sports & Outdoors,Fitness Equipment,LEGO,1018.17,2024-08-03,True
+PROD0000301,Samsung Shoes Premium Black,Fashion,Shoes,Samsung,235.8,2021-12-10,False
+PROD0000302,Maybelline Yoga & Pilates Essential Blue,Sports & Outdoors,Yoga & Pilates,Maybelline,328.84,2021-07-09,True
+PROD0000303,Mattel Men's Clothing Max White,Fashion,Men's Clothing,Mattel,594.79,2020-04-13,True
+PROD0000304,Amazon Basics Skincare Premium Red,Beauty & Personal Care,Skincare,Amazon Basics,125.75,2020-07-24,True
+PROD0000305,Nike Headphones Ultra Red,Electronics,Headphones,Nike,1637.44,2023-08-25,True
+PROD0000306,Philips Team Sports Essential Black,Sports & Outdoors,Team Sports,Philips,972.39,2023-08-28,True
+PROD0000307,Nike Headphones Max Black,Electronics,Headphones,Nike,2207.38,2024-09-08,False
+PROD0000308,Cuisinart Beverages Essential Silver,Grocery & Gourmet,Beverages,Cuisinart,60.42,2024-11-30,True
+PROD0000309,LEGO Smart Watches Lite Silver,Electronics,Smart Watches,LEGO,1512.92,2022-07-19,False
+PROD0000310,L'Oreal Watches Max Green,Fashion,Watches,L'Oreal,378.67,2020-08-18,True
+PROD0000311,Levi's Jewelry Premium White,Fashion,Jewelry,Levi's,521.44,2020-01-29,True
+PROD0000312,GoPro Camping Max Blue,Sports & Outdoors,Camping,GoPro,1138.35,2024-10-19,False
+PROD0000313,IKEA Children's Books Premium Black,Books,Children's Books,IKEA,16.66,2021-01-13,True
+PROD0000314,Cuisinart Pantry Staples Lite Red,Grocery & Gourmet,Pantry Staples,Cuisinart,21.35,2021-04-27,False
+PROD0000315,Philips Team Sports Classic Black,Sports & Outdoors,Team Sports,Philips,877.87,2021-06-19,True
+PROD0000316,GoPro Skincare Lite White,Beauty & Personal Care,Skincare,GoPro,38.11,2022-04-10,True
+PROD0000317,Cuisinart Kitchen Tools Lite Blue,Home & Kitchen,Kitchen Tools,Cuisinart,1129.06,2021-03-28,True
+PROD0000318,LG Accessories Classic Silver,Fashion,Accessories,LG,368.34,2022-05-01,False
+PROD0000319,GoPro Makeup Essential Green,Beauty & Personal Care,Makeup,GoPro,227.16,2020-06-16,False
+PROD0000320,Cuisinart Action Figures Pro Green,Toys & Games,Action Figures,Cuisinart,227.85,2023-01-26,True
+PROD0000321,IKEA Women's Clothing Ultra Black,Fashion,Women's Clothing,IKEA,684.75,2023-10-25,True
+PROD0000322,KitchenAid Snacks Essential Black,Grocery & Gourmet,Snacks,KitchenAid,41.81,2022-07-17,True
+PROD0000323,LEGO Business Ultra Gray,Books,Business,LEGO,12.43,2024-07-10,True
+PROD0000324,Ninja Cameras Premium White,Electronics,Cameras,Ninja,2043.89,2023-03-30,True
+PROD0000325,Casper Cameras Classic Black,Electronics,Cameras,Casper,1755.46,2020-05-21,False
+PROD0000326,Nike Smart Watches Max Green,Electronics,Smart Watches,Nike,462.25,2023-08-06,False
+PROD0000327,Levi's Dolls Ultra Red,Toys & Games,Dolls,Levi's,348.5,2020-06-13,True
+PROD0000328,Bose Action Figures Ultra Blue,Toys & Games,Action Figures,Bose,397.17,2020-09-17,True
+PROD0000329,Philips Smartphones Premium Blue,Electronics,Smartphones,Philips,1165.56,2022-05-18,False
+PROD0000330,Levi's Makeup Lite White,Beauty & Personal Care,Makeup,Levi's,105.81,2024-11-27,True
+PROD0000331,Mattel Cameras Pro White,Electronics,Cameras,Mattel,1918.64,2021-02-26,True
+PROD0000332,Samsung Bedding & Linens Premium Gray,Home & Kitchen,Bedding & Linens,Samsung,538.5,2024-11-21,True
+PROD0000333,Samsung Bath & Body Max Blue,Beauty & Personal Care,Bath & Body,Samsung,122.47,2021-03-20,True
+PROD0000334,Philips Bags & Luggage Premium Blue,Fashion,Bags & Luggage,Philips,193.46,2021-10-15,True
+PROD0000335,KitchenAid Hair Care Premium Blue,Beauty & Personal Care,Hair Care,KitchenAid,45.55,2021-03-28,False
+PROD0000336,Samsung Team Sports Classic Gray,Sports & Outdoors,Team Sports,Samsung,839.51,2020-12-24,False
+PROD0000337,Casper Snacks Premium Red,Grocery & Gourmet,Snacks,Casper,75.44,2024-05-28,True
+PROD0000338,LG Business Max Green,Books,Business,LG,47.78,2023-01-06,False
+PROD0000339,Philips Makeup Max Green,Beauty & Personal Care,Makeup,Philips,257.69,2022-08-06,True
+PROD0000340,Hasbro Business Ultra White,Books,Business,Hasbro,81.38,2021-06-06,True
+PROD0000341,Apple Building Sets Essential Silver,Toys & Games,Building Sets,Apple,369.28,2020-07-08,True
+PROD0000342,Adidas Smart Watches Classic Black,Electronics,Smart Watches,Adidas,1689.07,2024-11-24,True
+PROD0000343,HP Oral Care Max Red,Beauty & Personal Care,Oral Care,HP,202.42,2021-03-03,True
+PROD0000344,Dyson Fitness Equipment Premium Black,Sports & Outdoors,Fitness Equipment,Dyson,1406.37,2024-03-09,False
+PROD0000345,Mattel Bath & Body Ultra White,Beauty & Personal Care,Bath & Body,Mattel,212.02,2023-02-04,True
+PROD0000346,Levi's Cycling Lite Silver,Sports & Outdoors,Cycling,Levi's,805.14,2021-06-19,True
+PROD0000347,Amazon Basics Organic Foods Premium Red,Grocery & Gourmet,Organic Foods,Amazon Basics,64.62,2024-04-08,True
+PROD0000348,IKEA Hair Care Classic Green,Beauty & Personal Care,Hair Care,IKEA,125.94,2021-03-29,True
+PROD0000349,Hasbro Smart Watches Classic Gray,Electronics,Smart Watches,Hasbro,2337.87,2022-05-05,True
+PROD0000350,IKEA Women's Clothing Classic Green,Fashion,Women's Clothing,IKEA,190.17,2021-05-18,False
+PROD0000351,Dell Puzzles Premium Gray,Toys & Games,Puzzles,Dell,329.53,2024-02-23,False
+PROD0000352,HP Beverages Max White,Grocery & Gourmet,Beverages,HP,64.01,2024-01-15,False
+PROD0000353,Fitbit Bags & Luggage Classic Black,Fashion,Bags & Luggage,Fitbit,766.13,2024-09-14,True
+PROD0000354,Nike Smartphones Premium White,Electronics,Smartphones,Nike,356.67,2020-05-19,True
+PROD0000355,L'Oreal Wireless Earbuds Pro Blue,Electronics,Wireless Earbuds,L'Oreal,1148.18,2023-07-30,False
+PROD0000356,Sony Snacks Ultra Black,Grocery & Gourmet,Snacks,Sony,43.51,2020-02-04,True
+PROD0000357,L'Oreal Fitness Equipment Premium Red,Sports & Outdoors,Fitness Equipment,L'Oreal,1221.6,2024-07-09,True
+PROD0000358,L'Oreal Cookware Max Blue,Home & Kitchen,Cookware,L'Oreal,182.93,2022-12-14,True
+PROD0000359,Logitech Puzzles Lite Red,Toys & Games,Puzzles,Logitech,161.77,2022-07-29,True
+PROD0000360,GoPro Hair Care Pro Gray,Beauty & Personal Care,Hair Care,GoPro,248.93,2024-10-23,True
+PROD0000361,Adidas Home Decor Ultra Black,Home & Kitchen,Home Decor,Adidas,455.72,2023-07-28,True
+PROD0000362,Maybelline Men's Clothing Premium Green,Fashion,Men's Clothing,Maybelline,677.5,2021-11-09,True
+PROD0000363,Dyson Wireless Earbuds Premium Blue,Electronics,Wireless Earbuds,Dyson,2254.66,2022-08-31,True
+PROD0000364,GoPro Laptops Classic Blue,Electronics,Laptops,GoPro,2315.08,2023-09-09,True
+PROD0000365,IKEA Watches Max Blue,Fashion,Watches,IKEA,20.4,2020-10-22,False
+PROD0000366,Bose Furniture Classic Green,Home & Kitchen,Furniture,Bose,678.93,2024-10-05,False
+PROD0000367,Dell Dolls Essential Gray,Toys & Games,Dolls,Dell,297.2,2024-01-23,True
+PROD0000368,Amazon Basics Action Figures Essential Black,Toys & Games,Action Figures,Amazon Basics,177.65,2021-11-28,False
+PROD0000369,Fitbit Action Figures Ultra Red,Toys & Games,Action Figures,Fitbit,112.96,2021-04-12,True
+PROD0000370,Bose Business Premium Red,Books,Business,Bose,103.24,2020-06-24,True
+PROD0000371,Apple Bath & Body Max Red,Beauty & Personal Care,Bath & Body,Apple,27.37,2023-12-28,True
+PROD0000372,Casper Self-Help Pro Silver,Books,Self-Help,Casper,19.56,2022-06-29,True
+PROD0000373,LG Fitness Equipment Ultra Red,Sports & Outdoors,Fitness Equipment,LG,140.07,2023-02-14,False
+PROD0000374,Apple Cookware Pro Blue,Home & Kitchen,Cookware,Apple,427.93,2023-05-09,True
+PROD0000375,Philips Fiction Essential Black,Books,Fiction,Philips,64.42,2024-01-24,True
+PROD0000376,Adidas Jewelry Lite Silver,Fashion,Jewelry,Adidas,142.25,2021-07-03,False
+PROD0000377,Bose Men's Clothing Ultra Silver,Fashion,Men's Clothing,Bose,352.26,2022-09-18,True
+PROD0000378,Instant Pot Puzzles Ultra Blue,Toys & Games,Puzzles,Instant Pot,289.76,2023-06-16,True
+PROD0000379,LG Snacks Ultra Silver,Grocery & Gourmet,Snacks,LG,25.76,2024-09-19,False
+PROD0000380,IKEA Dolls Essential Green,Toys & Games,Dolls,IKEA,175.09,2023-08-26,True
+PROD0000381,Mattel Team Sports Max Red,Sports & Outdoors,Team Sports,Mattel,1421.45,2021-10-05,True
+PROD0000382,Philips Self-Help Premium Red,Books,Self-Help,Philips,111.29,2023-03-25,True
+PROD0000383,Ninja Dolls Ultra Silver,Toys & Games,Dolls,Ninja,327.52,2020-08-21,True
+PROD0000384,Dell Jewelry Premium Red,Fashion,Jewelry,Dell,443.68,2023-12-21,True
+PROD0000385,Anker Pantry Staples Essential Green,Grocery & Gourmet,Pantry Staples,Anker,56.04,2024-06-17,False
+PROD0000386,Fitbit Beverages Lite Gray,Grocery & Gourmet,Beverages,Fitbit,25.62,2020-11-11,False
+PROD0000387,Levi's Fiction Ultra Blue,Books,Fiction,Levi's,148.64,2022-03-31,False
+PROD0000388,Canon Tablets Classic Blue,Electronics,Tablets,Canon,2240.32,2023-07-30,True
+PROD0000389,Instant Pot Storage & Organization Lite White,Home & Kitchen,Storage & Organization,Instant Pot,790.83,2023-08-18,True
+PROD0000390,IKEA Textbooks Ultra Black,Books,Textbooks,IKEA,144.99,2020-01-22,True
+PROD0000391,L'Oreal Outdoor Gear Classic Blue,Sports & Outdoors,Outdoor Gear,L'Oreal,1122.81,2023-11-09,True
+PROD0000392,Adidas Pantry Staples Premium Blue,Grocery & Gourmet,Pantry Staples,Adidas,38.12,2023-11-15,True
+PROD0000393,Maybelline Action Figures Ultra Black,Toys & Games,Action Figures,Maybelline,46.3,2020-08-25,True
+PROD0000394,IKEA Puzzles Max Blue,Toys & Games,Puzzles,IKEA,184.86,2022-09-16,True
+PROD0000395,Levi's Snacks Ultra Silver,Grocery & Gourmet,Snacks,Levi's,58.32,2020-05-17,True
+PROD0000396,Sony Laptops Premium Black,Electronics,Laptops,Sony,2125.21,2023-10-18,True
+PROD0000397,Bose Oral Care Lite Blue,Beauty & Personal Care,Oral Care,Bose,166.92,2022-05-23,False
+PROD0000398,Fitbit Fragrances Premium Gray,Beauty & Personal Care,Fragrances,Fitbit,57.78,2022-06-04,False
+PROD0000399,Levi's Wireless Earbuds Ultra Black,Electronics,Wireless Earbuds,Levi's,1486.62,2023-12-14,True
+PROD0000400,Dell Hair Care Essential Black,Beauty & Personal Care,Hair Care,Dell,212.02,2023-03-28,True
+PROD0000401,IKEA Shoes Pro Silver,Fashion,Shoes,IKEA,164.08,2023-10-05,False
+PROD0000402,Adidas Educational Toys Classic Black,Toys & Games,Educational Toys,Adidas,246.47,2021-12-13,True
+PROD0000403,Bose International Foods Premium Green,Grocery & Gourmet,International Foods,Bose,65.47,2021-09-01,True
+PROD0000404,Amazon Basics Shoes Pro White,Fashion,Shoes,Amazon Basics,196.95,2022-02-03,True
+PROD0000405,Mattel Business Ultra Red,Books,Business,Mattel,24.13,2021-01-15,False
+PROD0000406,Bose Bags & Luggage Max White,Fashion,Bags & Luggage,Bose,395.8,2021-10-06,False
+PROD0000407,Sony Tablets Max Green,Electronics,Tablets,Sony,1219.25,2022-02-25,False
+PROD0000408,Maybelline Comics & Graphic Novels Essential Red,Books,Comics & Graphic Novels,Maybelline,64.68,2022-09-27,True
+PROD0000409,Sony Bedding & Linens Max Silver,Home & Kitchen,Bedding & Linens,Sony,956.08,2020-03-07,True
+PROD0000410,Philips Oral Care Ultra Blue,Beauty & Personal Care,Oral Care,Philips,52.96,2024-02-29,False
+PROD0000411,Amazon Basics Bedding & Linens Classic Green,Home & Kitchen,Bedding & Linens,Amazon Basics,325.13,2022-01-21,True
+PROD0000412,Dyson International Foods Pro Gray,Grocery & Gourmet,International Foods,Dyson,79.2,2024-08-26,True
+PROD0000413,Levi's Fitness Equipment Essential Green,Sports & Outdoors,Fitness Equipment,Levi's,401.59,2020-06-27,False
+PROD0000414,Logitech Storage & Organization Essential Gray,Home & Kitchen,Storage & Organization,Logitech,288.15,2023-04-19,True
+PROD0000415,Mattel Non-Fiction Max Green,Books,Non-Fiction,Mattel,24.33,2021-02-27,True
+PROD0000416,Ninja Educational Toys Max Silver,Toys & Games,Educational Toys,Ninja,240.76,2023-12-12,True
+PROD0000417,Ninja Camping Classic Gray,Sports & Outdoors,Camping,Ninja,1429.07,2024-07-27,True
+PROD0000418,Logitech Watches Pro Silver,Fashion,Watches,Logitech,333.98,2024-11-10,True
+PROD0000419,LG Women's Clothing Essential White,Fashion,Women's Clothing,LG,571.42,2024-04-08,False
+PROD0000420,LEGO Beverages Premium Red,Grocery & Gourmet,Beverages,LEGO,51.33,2022-02-07,False
+PROD0000421,Logitech Kitchen Tools Pro Red,Home & Kitchen,Kitchen Tools,Logitech,1056.75,2022-11-21,True
+PROD0000422,Maybelline Dolls Pro Green,Toys & Games,Dolls,Maybelline,134.28,2024-05-04,True
+PROD0000423,GoPro Coffee & Tea Essential Black,Grocery & Gourmet,Coffee & Tea,GoPro,56.39,2024-06-17,False
+PROD0000424,Anker Fragrances Lite Silver,Beauty & Personal Care,Fragrances,Anker,65.92,2024-08-23,True
+PROD0000425,LEGO Educational Toys Essential Red,Toys & Games,Educational Toys,LEGO,56.58,2024-06-02,True
+PROD0000426,Amazon Basics Smartphones Essential Red,Electronics,Smartphones,Amazon Basics,1571.06,2020-02-03,True
+PROD0000427,Levi's Accessories Ultra White,Fashion,Accessories,Levi's,8.54,2023-11-11,True
+PROD0000428,Belkin Outdoor Gear Lite Black,Sports & Outdoors,Outdoor Gear,Belkin,1399.76,2023-09-02,True
+PROD0000429,Casper Fitness Equipment Premium White,Sports & Outdoors,Fitness Equipment,Casper,1000.12,2020-04-16,False
+PROD0000430,Canon Yoga & Pilates Ultra Gray,Sports & Outdoors,Yoga & Pilates,Canon,1135.3,2020-07-05,True
+PROD0000431,Maybelline Wireless Earbuds Classic White,Electronics,Wireless Earbuds,Maybelline,208.68,2022-11-29,False
+PROD0000432,Canon Smartphones Pro Green,Electronics,Smartphones,Canon,868.78,2022-05-14,True
+PROD0000433,Instant Pot Snacks Premium Green,Grocery & Gourmet,Snacks,Instant Pot,31.88,2020-07-28,True
+PROD0000434,KitchenAid Puzzles Ultra Green,Toys & Games,Puzzles,KitchenAid,123.21,2024-07-23,True
+PROD0000435,L'Oreal Men's Clothing Classic Gray,Fashion,Men's Clothing,L'Oreal,454.13,2020-12-02,False
+PROD0000436,Dyson Building Sets Max Red,Toys & Games,Building Sets,Dyson,253.09,2023-06-15,False
+PROD0000437,KitchenAid Skincare Essential Black,Beauty & Personal Care,Skincare,KitchenAid,32.84,2023-04-22,False
+PROD0000438,IKEA Dolls Max Silver,Toys & Games,Dolls,IKEA,317.48,2023-08-13,True
+PROD0000439,Mattel Oral Care Classic Silver,Beauty & Personal Care,Oral Care,Mattel,181.2,2024-05-14,True
+PROD0000440,L'Oreal Outdoor Gear Max Gray,Sports & Outdoors,Outdoor Gear,L'Oreal,914.32,2022-03-13,True
+PROD0000441,Maybelline Wireless Earbuds Max Red,Electronics,Wireless Earbuds,Maybelline,973.93,2023-07-30,True
+PROD0000442,Cuisinart Tablets Ultra Green,Electronics,Tablets,Cuisinart,801.43,2024-09-14,False
+PROD0000443,GoPro Educational Toys Ultra Green,Toys & Games,Educational Toys,GoPro,73.24,2020-05-29,True
+PROD0000444,Ninja Cookware Pro Green,Home & Kitchen,Cookware,Ninja,262.81,2022-03-26,True
+PROD0000445,Canon Business Premium Blue,Books,Business,Canon,62.73,2023-01-06,True
+PROD0000446,Philips Fitness Equipment Max Green,Sports & Outdoors,Fitness Equipment,Philips,127.74,2020-11-14,True
+PROD0000447,Fitbit Children's Books Premium Gray,Books,Children's Books,Fitbit,115.43,2023-08-10,True
+PROD0000448,Nike Yoga & Pilates Essential White,Sports & Outdoors,Yoga & Pilates,Nike,1097.64,2020-04-28,True
+PROD0000449,Amazon Basics Home Decor Classic Black,Home & Kitchen,Home Decor,Amazon Basics,546.78,2021-09-25,True
+PROD0000450,Canon Cookware Pro White,Home & Kitchen,Cookware,Canon,168.97,2022-10-13,True
+PROD0000451,Casper Outdoor Gear Essential Green,Sports & Outdoors,Outdoor Gear,Casper,199.13,2021-07-04,True
+PROD0000452,Logitech Tablets Classic Black,Electronics,Tablets,Logitech,1081.87,2021-06-22,True
+PROD0000453,L'Oreal Organic Foods Ultra Green,Grocery & Gourmet,Organic Foods,L'Oreal,30.09,2023-03-06,True
+PROD0000454,Ninja Board Games Classic Gray,Toys & Games,Board Games,Ninja,310.46,2024-01-20,True
+PROD0000455,L'Oreal Bath & Body Essential Green,Beauty & Personal Care,Bath & Body,L'Oreal,3.76,2020-01-26,True
+PROD0000456,Casper TVs & Displays Max White,Electronics,TVs & Displays,Casper,966.7,2024-10-22,True
+PROD0000457,IKEA Non-Fiction Premium Silver,Books,Non-Fiction,IKEA,40.25,2021-07-09,True
+PROD0000458,L'Oreal Action Figures Pro White,Toys & Games,Action Figures,L'Oreal,270.96,2021-04-02,True
+PROD0000459,KitchenAid Fiction Lite Green,Books,Fiction,KitchenAid,71.9,2024-09-26,True
+PROD0000460,Hasbro Action Figures Lite White,Toys & Games,Action Figures,Hasbro,185.41,2021-08-20,True
+PROD0000461,Casper Fragrances Ultra Green,Beauty & Personal Care,Fragrances,Casper,178.73,2024-05-08,True
+PROD0000462,Sony Makeup Pro White,Beauty & Personal Care,Makeup,Sony,279.92,2023-01-14,True
+PROD0000463,Sony Tablets Ultra Green,Electronics,Tablets,Sony,1900.94,2024-02-20,True
+PROD0000464,L'Oreal Small Appliances Ultra Red,Home & Kitchen,Small Appliances,L'Oreal,1179.82,2020-05-02,True
+PROD0000465,Samsung Fitness Equipment Essential Blue,Sports & Outdoors,Fitness Equipment,Samsung,1382.7,2022-04-25,True
+PROD0000466,Apple Coffee & Tea Classic White,Grocery & Gourmet,Coffee & Tea,Apple,47.3,2023-07-29,False
+PROD0000467,LEGO Bedding & Linens Premium White,Home & Kitchen,Bedding & Linens,LEGO,79.43,2021-04-29,True
+PROD0000468,Cuisinart Team Sports Premium Green,Sports & Outdoors,Team Sports,Cuisinart,1203.22,2024-02-15,True
+PROD0000469,Ninja Dolls Max White,Toys & Games,Dolls,Ninja,97.28,2024-05-16,True
+PROD0000470,Bose Men's Clothing Lite Red,Fashion,Men's Clothing,Bose,364.06,2020-09-04,True
+PROD0000471,Philips Fragrances Essential Black,Beauty & Personal Care,Fragrances,Philips,140.61,2020-07-04,True
+PROD0000472,Canon Yoga & Pilates Max Green,Sports & Outdoors,Yoga & Pilates,Canon,908.92,2024-10-20,True
+PROD0000473,Canon Men's Clothing Lite Red,Fashion,Men's Clothing,Canon,204.59,2022-11-17,True
+PROD0000474,Anker Team Sports Pro Red,Sports & Outdoors,Team Sports,Anker,1486.11,2024-10-16,False
+PROD0000475,Levi's Skincare Essential White,Beauty & Personal Care,Skincare,Levi's,33.27,2020-09-05,True
+PROD0000476,LG Wireless Earbuds Ultra Silver,Electronics,Wireless Earbuds,LG,507.36,2023-11-06,True
+PROD0000477,Sony Fitness Equipment Max Gray,Sports & Outdoors,Fitness Equipment,Sony,1495.77,2022-06-27,True
+PROD0000478,Anker Storage & Organization Pro Black,Home & Kitchen,Storage & Organization,Anker,971.62,2022-08-02,True
+PROD0000479,Nike Bags & Luggage Ultra Red,Fashion,Bags & Luggage,Nike,658.77,2020-03-01,False
+PROD0000480,Casper Non-Fiction Max Silver,Books,Non-Fiction,Casper,35.35,2021-07-27,False
+PROD0000481,Mattel Men's Clothing Max Gray,Fashion,Men's Clothing,Mattel,498.39,2021-08-27,False
+PROD0000482,Maybelline Children's Books Lite Red,Books,Children's Books,Maybelline,12.9,2020-10-08,False
+PROD0000483,KitchenAid Bath & Body Max Gray,Beauty & Personal Care,Bath & Body,KitchenAid,239.77,2024-06-30,True
+PROD0000484,Canon Textbooks Classic Green,Books,Textbooks,Canon,56.43,2022-09-19,True
+PROD0000485,Ninja Dolls Lite Blue,Toys & Games,Dolls,Ninja,76.03,2021-03-24,True
+PROD0000486,Logitech Fitness Equipment Classic Silver,Sports & Outdoors,Fitness Equipment,Logitech,1487.38,2024-04-19,True
+PROD0000487,Instant Pot Men's Clothing Lite Blue,Fashion,Men's Clothing,Instant Pot,528.24,2024-07-29,True
+PROD0000488,Belkin Oral Care Ultra Silver,Beauty & Personal Care,Oral Care,Belkin,294.85,2024-09-14,True
+PROD0000489,LEGO Women's Clothing Premium Gray,Fashion,Women's Clothing,LEGO,259.86,2022-01-04,True
+PROD0000490,LEGO Educational Toys Max Green,Toys & Games,Educational Toys,LEGO,61.13,2024-07-17,False
+PROD0000491,Maybelline Outdoor Gear Pro White,Sports & Outdoors,Outdoor Gear,Maybelline,66.57,2023-05-17,True
+PROD0000492,Sony TVs & Displays Classic White,Electronics,TVs & Displays,Sony,839.36,2024-07-09,True
+PROD0000493,Bose Building Sets Essential Green,Toys & Games,Building Sets,Bose,367.92,2021-10-24,True
+PROD0000494,LEGO Headphones Max Green,Electronics,Headphones,LEGO,1766.17,2020-08-15,True
+PROD0000495,Canon Furniture Ultra Blue,Home & Kitchen,Furniture,Canon,1130.6,2020-07-25,True
+PROD0000496,LG Team Sports Premium Red,Sports & Outdoors,Team Sports,LG,1464.03,2024-06-09,False
+PROD0000497,Canon Board Games Premium Blue,Toys & Games,Board Games,Canon,387.65,2024-05-30,True
+PROD0000498,LEGO Bath & Body Ultra Silver,Beauty & Personal Care,Bath & Body,LEGO,244.89,2024-02-12,True
+PROD0000499,HP Women's Clothing Premium Blue,Fashion,Women's Clothing,HP,9.42,2022-03-12,True
+PROD0000500,IKEA Bags & Luggage Classic White,Fashion,Bags & Luggage,IKEA,737.46,2023-08-02,True
+PROD0000501,IKEA Beverages Max Silver,Grocery & Gourmet,Beverages,IKEA,60.14,2021-10-16,True
+PROD0000502,Canon Storage & Organization Premium Silver,Home & Kitchen,Storage & Organization,Canon,805.68,2022-07-03,True
+PROD0000503,Instant Pot Outdoor Gear Lite Silver,Sports & Outdoors,Outdoor Gear,Instant Pot,1042.83,2024-05-30,True
+PROD0000504,Adidas Smartphones Ultra White,Electronics,Smartphones,Adidas,1103.98,2024-12-16,False
+PROD0000505,Casper Organic Foods Pro Green,Grocery & Gourmet,Organic Foods,Casper,44.59,2022-09-08,True
+PROD0000506,Apple Accessories Pro Silver,Fashion,Accessories,Apple,640.96,2020-02-11,True
+PROD0000507,Apple Fitness Equipment Ultra White,Sports & Outdoors,Fitness Equipment,Apple,519.29,2024-02-08,True
+PROD0000508,Mattel Furniture Ultra Gray,Home & Kitchen,Furniture,Mattel,1182.4,2020-03-04,False
+PROD0000509,KitchenAid Bags & Luggage Pro Black,Fashion,Bags & Luggage,KitchenAid,351.89,2021-11-09,True
+PROD0000510,Canon Fragrances Premium Blue,Beauty & Personal Care,Fragrances,Canon,167.57,2021-06-27,True
+PROD0000511,Amazon Basics Outdoor Gear Classic Blue,Sports & Outdoors,Outdoor Gear,Amazon Basics,83.96,2024-09-16,False
+PROD0000512,Casper Men's Clothing Pro Silver,Fashion,Men's Clothing,Casper,11.02,2024-08-14,False
+PROD0000513,Sony Skincare Premium Silver,Beauty & Personal Care,Skincare,Sony,64.47,2020-06-16,False
+PROD0000514,Logitech Furniture Ultra Gray,Home & Kitchen,Furniture,Logitech,479.97,2021-06-26,True
+PROD0000515,Casper Non-Fiction Lite White,Books,Non-Fiction,Casper,133.28,2022-07-01,True
+PROD0000516,Levi's Cycling Essential Silver,Sports & Outdoors,Cycling,Levi's,402.47,2023-03-01,True
+PROD0000517,Canon Watches Pro Gray,Fashion,Watches,Canon,536.64,2021-12-05,False
+PROD0000518,Samsung Oral Care Essential Blue,Beauty & Personal Care,Oral Care,Samsung,252.72,2022-05-07,False
+PROD0000519,Philips Fragrances Essential Gray,Beauty & Personal Care,Fragrances,Philips,26.45,2020-03-12,True
+PROD0000520,Levi's Storage & Organization Max White,Home & Kitchen,Storage & Organization,Levi's,211.59,2024-07-13,True
+PROD0000521,Nike Men's Clothing Premium Red,Fashion,Men's Clothing,Nike,70.07,2021-02-17,True
+PROD0000522,Cuisinart Team Sports Essential Black,Sports & Outdoors,Team Sports,Cuisinart,1093.38,2020-06-27,False
+PROD0000523,IKEA Children's Books Classic Red,Books,Children's Books,IKEA,129.07,2024-11-23,True
+PROD0000524,Nike Fiction Classic Blue,Books,Fiction,Nike,25.85,2023-04-08,True
+PROD0000525,Dell Bedding & Linens Lite Green,Home & Kitchen,Bedding & Linens,Dell,125.68,2023-01-01,True
+PROD0000526,Adidas Self-Help Classic Blue,Books,Self-Help,Adidas,99.6,2022-08-26,True
+PROD0000527,Adidas Shoes Classic Gray,Fashion,Shoes,Adidas,121.93,2023-11-21,False
+PROD0000528,KitchenAid Cameras Premium White,Electronics,Cameras,KitchenAid,2199.21,2020-04-10,False
+PROD0000529,Sony Team Sports Essential Silver,Sports & Outdoors,Team Sports,Sony,513.42,2021-09-28,True
+PROD0000530,GoPro Coffee & Tea Essential White,Grocery & Gourmet,Coffee & Tea,GoPro,9.66,2020-10-02,True
+PROD0000531,Ninja Pantry Staples Classic Gray,Grocery & Gourmet,Pantry Staples,Ninja,58.85,2020-07-01,True
+PROD0000532,Cuisinart Beverages Premium Red,Grocery & Gourmet,Beverages,Cuisinart,66.27,2024-04-04,True
+PROD0000533,Apple Headphones Classic Red,Electronics,Headphones,Apple,788.14,2020-10-04,True
+PROD0000534,KitchenAid Women's Clothing Essential Black,Fashion,Women's Clothing,KitchenAid,667.68,2021-05-25,True
+PROD0000535,Cuisinart Snacks Max Silver,Grocery & Gourmet,Snacks,Cuisinart,30.11,2022-01-24,False
+PROD0000536,Cuisinart Comics & Graphic Novels Pro White,Books,Comics & Graphic Novels,Cuisinart,22.09,2022-02-01,False
+PROD0000537,Belkin Beverages Classic Silver,Grocery & Gourmet,Beverages,Belkin,39.02,2021-12-06,True
+PROD0000538,Anker Yoga & Pilates Lite Black,Sports & Outdoors,Yoga & Pilates,Anker,1036.39,2022-03-02,True
+PROD0000539,LEGO Watches Max Green,Fashion,Watches,LEGO,625.63,2021-03-29,True
+PROD0000540,Fitbit Hair Care Pro Green,Beauty & Personal Care,Hair Care,Fitbit,124.62,2024-05-17,True
+PROD0000541,Fitbit Beverages Essential Black,Grocery & Gourmet,Beverages,Fitbit,15.51,2021-04-03,True
+PROD0000542,Canon Yoga & Pilates Ultra Red,Sports & Outdoors,Yoga & Pilates,Canon,967.68,2024-10-10,True
+PROD0000543,Dyson Pantry Staples Premium Blue,Grocery & Gourmet,Pantry Staples,Dyson,38.4,2024-08-15,False
+PROD0000544,L'Oreal Cookware Essential Green,Home & Kitchen,Cookware,L'Oreal,1199.32,2022-02-05,True
+PROD0000545,Amazon Basics Yoga & Pilates Lite Silver,Sports & Outdoors,Yoga & Pilates,Amazon Basics,727.79,2023-08-04,True
+PROD0000546,Fitbit Team Sports Premium Silver,Sports & Outdoors,Team Sports,Fitbit,1069.53,2021-01-20,True
+PROD0000547,Logitech Skincare Essential Blue,Beauty & Personal Care,Skincare,Logitech,257.62,2022-04-07,True
+PROD0000548,Sony Jewelry Lite Silver,Fashion,Jewelry,Sony,527.08,2022-05-07,False
+PROD0000549,Samsung Comics & Graphic Novels Classic Green,Books,Comics & Graphic Novels,Samsung,89.12,2021-01-23,True
+PROD0000550,Hasbro Bath & Body Ultra Gray,Beauty & Personal Care,Bath & Body,Hasbro,192.58,2022-01-04,True
+PROD0000551,GoPro Watches Max Silver,Fashion,Watches,GoPro,702.18,2020-07-18,False
+PROD0000552,Ninja Jewelry Classic Green,Fashion,Jewelry,Ninja,582.35,2021-01-09,True
+PROD0000553,Casper Small Appliances Essential Silver,Home & Kitchen,Small Appliances,Casper,271.88,2022-05-11,True
+PROD0000554,LEGO Puzzles Essential Black,Toys & Games,Puzzles,LEGO,121.15,2022-08-21,True
+PROD0000555,KitchenAid Home Decor Pro Green,Home & Kitchen,Home Decor,KitchenAid,237.48,2023-10-26,False
+PROD0000556,Samsung Cycling Max White,Sports & Outdoors,Cycling,Samsung,1307.57,2021-02-14,True
+PROD0000557,KitchenAid Children's Books Ultra White,Books,Children's Books,KitchenAid,136.37,2021-10-09,True
+PROD0000558,IKEA Home Decor Max Silver,Home & Kitchen,Home Decor,IKEA,759.08,2023-07-23,True
+PROD0000559,Ninja TVs & Displays Essential White,Electronics,TVs & Displays,Ninja,535.32,2023-03-26,True
+PROD0000560,LG Snacks Premium Red,Grocery & Gourmet,Snacks,LG,49.93,2022-04-06,False
+PROD0000561,Sony Organic Foods Max Gray,Grocery & Gourmet,Organic Foods,Sony,4.94,2022-02-03,True
+PROD0000562,Anker Outdoor Play Pro Gray,Toys & Games,Outdoor Play,Anker,214.76,2020-01-09,True
+PROD0000563,KitchenAid Bath & Body Max Black,Beauty & Personal Care,Bath & Body,KitchenAid,105.27,2022-02-24,True
+PROD0000564,Anker Men's Clothing Lite Red,Fashion,Men's Clothing,Anker,44.21,2024-01-30,True
+PROD0000565,LG Comics & Graphic Novels Ultra Silver,Books,Comics & Graphic Novels,LG,54.04,2024-03-16,True
+PROD0000566,Adidas Watches Max Gray,Fashion,Watches,Adidas,23.15,2020-09-25,True
+PROD0000567,Amazon Basics Headphones Premium Green,Electronics,Headphones,Amazon Basics,925.98,2020-03-17,False
+PROD0000568,Mattel Camping Pro Gray,Sports & Outdoors,Camping,Mattel,82.39,2020-08-09,True
+PROD0000569,Nike Laptops Pro Blue,Electronics,Laptops,Nike,1119.12,2021-06-01,False
+PROD0000570,Canon Women's Clothing Pro Silver,Fashion,Women's Clothing,Canon,551.11,2022-05-11,True
+PROD0000571,Mattel Camping Ultra Green,Sports & Outdoors,Camping,Mattel,1054.08,2020-08-02,True
+PROD0000572,Logitech Fitness Equipment Max Blue,Sports & Outdoors,Fitness Equipment,Logitech,168.33,2021-02-13,True
+PROD0000573,Canon Hair Care Max Black,Beauty & Personal Care,Hair Care,Canon,124.7,2023-01-27,False
+PROD0000574,Cuisinart Bath & Body Max Black,Beauty & Personal Care,Bath & Body,Cuisinart,145.76,2020-01-27,True
+PROD0000575,LEGO Storage & Organization Max Black,Home & Kitchen,Storage & Organization,LEGO,804.48,2024-05-15,True
+PROD0000576,Fitbit Furniture Lite Silver,Home & Kitchen,Furniture,Fitbit,281.24,2022-08-08,True
+PROD0000577,Bose Storage & Organization Essential Silver,Home & Kitchen,Storage & Organization,Bose,1049.6,2022-01-07,True
+PROD0000578,Amazon Basics Comics & Graphic Novels Essential Black,Books,Comics & Graphic Novels,Amazon Basics,17.87,2020-01-20,True
+PROD0000579,Casper Shoes Classic Silver,Fashion,Shoes,Casper,716.47,2024-12-04,True
+PROD0000580,IKEA Outdoor Play Ultra Red,Toys & Games,Outdoor Play,IKEA,77.23,2022-07-23,True
+PROD0000581,Belkin Comics & Graphic Novels Ultra Gray,Books,Comics & Graphic Novels,Belkin,73.82,2024-12-19,True
+PROD0000582,Canon Small Appliances Essential White,Home & Kitchen,Small Appliances,Canon,873.06,2020-07-31,False
+PROD0000583,GoPro International Foods Classic Red,Grocery & Gourmet,International Foods,GoPro,36.18,2024-05-14,True
+PROD0000584,Maybelline Headphones Pro Red,Electronics,Headphones,Maybelline,2302.19,2022-06-21,True
+PROD0000585,Fitbit Furniture Premium Green,Home & Kitchen,Furniture,Fitbit,380.51,2023-10-20,True
+PROD0000586,L'Oreal Educational Toys Classic Black,Toys & Games,Educational Toys,L'Oreal,276.86,2022-06-05,True
+PROD0000587,GoPro Pantry Staples Ultra White,Grocery & Gourmet,Pantry Staples,GoPro,54.75,2024-09-14,True
+PROD0000588,L'Oreal Headphones Essential Red,Electronics,Headphones,L'Oreal,2124.38,2024-11-15,True
+PROD0000589,Maybelline Storage & Organization Lite Silver,Home & Kitchen,Storage & Organization,Maybelline,388.16,2020-04-13,True
+PROD0000590,Anker Business Ultra Red,Books,Business,Anker,38.31,2024-06-28,False
+PROD0000591,Maybelline Storage & Organization Pro Red,Home & Kitchen,Storage & Organization,Maybelline,539.25,2024-03-06,True
+PROD0000592,Nike Home Decor Classic Black,Home & Kitchen,Home Decor,Nike,47.82,2024-08-18,True
+PROD0000593,Hasbro Camping Premium Red,Sports & Outdoors,Camping,Hasbro,318.21,2021-11-29,True
+PROD0000594,Belkin Wireless Earbuds Classic Green,Electronics,Wireless Earbuds,Belkin,1144.33,2023-06-23,False
+PROD0000595,Levi's Building Sets Essential Gray,Toys & Games,Building Sets,Levi's,50.04,2021-03-30,True
+PROD0000596,Anker Puzzles Essential Silver,Toys & Games,Puzzles,Anker,255.3,2023-01-26,True
+PROD0000597,KitchenAid Cookware Max Green,Home & Kitchen,Cookware,KitchenAid,201.17,2024-01-08,False
+PROD0000598,Mattel Furniture Pro Green,Home & Kitchen,Furniture,Mattel,239.13,2022-03-15,True
+PROD0000599,Canon Beverages Essential Red,Grocery & Gourmet,Beverages,Canon,28.36,2020-04-05,True
+PROD0000600,GoPro Organic Foods Classic White,Grocery & Gourmet,Organic Foods,GoPro,47.97,2022-10-18,True
+PROD0000601,Anker Cameras Classic Green,Electronics,Cameras,Anker,1469.02,2020-12-28,True
+PROD0000602,Adidas Men's Clothing Classic Silver,Fashion,Men's Clothing,Adidas,528.76,2022-10-29,False
+PROD0000603,Cuisinart Children's Books Max Silver,Books,Children's Books,Cuisinart,105.11,2022-03-25,True
+PROD0000604,Logitech Cycling Ultra Blue,Sports & Outdoors,Cycling,Logitech,208.72,2023-12-04,True
+PROD0000605,HP Building Sets Premium White,Toys & Games,Building Sets,HP,374.53,2021-02-15,True
+PROD0000606,Casper Yoga & Pilates Max Gray,Sports & Outdoors,Yoga & Pilates,Casper,1382.58,2023-08-24,True
+PROD0000607,Amazon Basics Building Sets Classic Red,Toys & Games,Building Sets,Amazon Basics,305.51,2023-04-08,False
+PROD0000608,Logitech Cycling Pro Black,Sports & Outdoors,Cycling,Logitech,29.03,2022-02-19,True
+PROD0000609,Dyson Smartphones Essential White,Electronics,Smartphones,Dyson,678.44,2021-08-09,True
+PROD0000610,Samsung Watches Lite White,Fashion,Watches,Samsung,554.95,2024-03-23,True
+PROD0000611,Levi's Outdoor Play Essential Gray,Toys & Games,Outdoor Play,Levi's,45.48,2024-02-23,True
+PROD0000612,L'Oreal Non-Fiction Essential Gray,Books,Non-Fiction,L'Oreal,118.51,2021-08-12,True
+PROD0000613,Nike Business Premium Silver,Books,Business,Nike,143.68,2023-02-04,True
+PROD0000614,Dyson Smart Watches Essential Green,Electronics,Smart Watches,Dyson,1557.1,2024-11-17,False
+PROD0000615,Canon Bath & Body Lite Green,Beauty & Personal Care,Bath & Body,Canon,213.73,2023-04-20,True
+PROD0000616,Levi's Hair Care Premium Black,Beauty & Personal Care,Hair Care,Levi's,55.7,2021-01-17,True
+PROD0000617,Samsung Home Decor Classic Silver,Home & Kitchen,Home Decor,Samsung,517.07,2020-09-23,True
+PROD0000618,IKEA Fitness Equipment Max Black,Sports & Outdoors,Fitness Equipment,IKEA,704.83,2020-11-10,True
+PROD0000619,Maybelline Smart Watches Classic Silver,Electronics,Smart Watches,Maybelline,1977.92,2020-05-29,True
+PROD0000620,L'Oreal Makeup Classic White,Beauty & Personal Care,Makeup,L'Oreal,23.25,2022-05-01,False
+PROD0000621,Instant Pot Furniture Premium Silver,Home & Kitchen,Furniture,Instant Pot,1060.66,2021-11-09,True
+PROD0000622,Dell Outdoor Gear Ultra Blue,Sports & Outdoors,Outdoor Gear,Dell,931.24,2024-08-13,True
+PROD0000623,Casper Kitchen Tools Premium Blue,Home & Kitchen,Kitchen Tools,Casper,537.57,2023-06-26,True
+PROD0000624,Adidas Tablets Pro Red,Electronics,Tablets,Adidas,2291.09,2021-06-09,True
+PROD0000625,L'Oreal Tablets Ultra Red,Electronics,Tablets,L'Oreal,2010.0,2020-03-30,True
+PROD0000626,L'Oreal Hair Care Pro White,Beauty & Personal Care,Hair Care,L'Oreal,27.46,2024-05-02,True
+PROD0000627,GoPro Small Appliances Max Green,Home & Kitchen,Small Appliances,GoPro,757.27,2023-11-04,False
+PROD0000628,Hasbro Small Appliances Premium Green,Home & Kitchen,Small Appliances,Hasbro,995.35,2022-06-10,True
+PROD0000629,Levi's Men's Clothing Pro Black,Fashion,Men's Clothing,Levi's,575.76,2020-05-30,True
+PROD0000630,Ninja Watches Classic Green,Fashion,Watches,Ninja,450.0,2021-04-11,True
+PROD0000631,Levi's Business Ultra Silver,Books,Business,Levi's,96.01,2020-02-04,False
+PROD0000632,Sony Bedding & Linens Classic Black,Home & Kitchen,Bedding & Linens,Sony,771.5,2024-03-28,True
+PROD0000633,Cuisinart Furniture Lite Green,Home & Kitchen,Furniture,Cuisinart,605.89,2023-11-05,True
+PROD0000634,Dell Furniture Ultra Red,Home & Kitchen,Furniture,Dell,1112.4,2024-08-10,True
+PROD0000635,Hasbro Beverages Premium Red,Grocery & Gourmet,Beverages,Hasbro,19.15,2024-06-19,True
+PROD0000636,GoPro Shoes Essential Green,Fashion,Shoes,GoPro,710.49,2024-02-02,True
+PROD0000637,Amazon Basics Headphones Classic Blue,Electronics,Headphones,Amazon Basics,118.81,2022-03-18,True
+PROD0000638,HP Outdoor Gear Premium Silver,Sports & Outdoors,Outdoor Gear,HP,1114.73,2021-03-09,False
+PROD0000639,Bose Women's Clothing Essential Silver,Fashion,Women's Clothing,Bose,182.86,2021-02-01,True
+PROD0000640,Logitech Jewelry Pro Green,Fashion,Jewelry,Logitech,457.3,2024-03-18,False
+PROD0000641,GoPro Furniture Pro White,Home & Kitchen,Furniture,GoPro,85.5,2024-01-26,False
+PROD0000642,LG Puzzles Max Black,Toys & Games,Puzzles,LG,270.16,2021-08-06,True
+PROD0000643,Maybelline Hair Care Classic Gray,Beauty & Personal Care,Hair Care,Maybelline,136.84,2021-09-18,True
+PROD0000644,IKEA Outdoor Play Max Black,Toys & Games,Outdoor Play,IKEA,383.67,2021-10-03,True
+PROD0000645,HP Bath & Body Lite Green,Beauty & Personal Care,Bath & Body,HP,193.33,2022-01-06,True
+PROD0000646,Levi's Dolls Essential Silver,Toys & Games,Dolls,Levi's,180.92,2022-09-24,True
+PROD0000647,Mattel Jewelry Lite Green,Fashion,Jewelry,Mattel,72.92,2024-08-19,True
+PROD0000648,HP Hair Care Pro Gray,Beauty & Personal Care,Hair Care,HP,266.24,2020-06-03,True
+PROD0000649,Dell Cameras Pro Blue,Electronics,Cameras,Dell,1481.24,2021-06-17,False
+PROD0000650,Adidas Shoes Essential Blue,Fashion,Shoes,Adidas,184.86,2024-02-10,True
+PROD0000651,L'Oreal Accessories Ultra Silver,Fashion,Accessories,L'Oreal,412.25,2022-10-25,True
+PROD0000652,GoPro Oral Care Classic White,Beauty & Personal Care,Oral Care,GoPro,52.26,2022-07-02,True
+PROD0000653,LEGO Bags & Luggage Max Gray,Fashion,Bags & Luggage,LEGO,530.26,2024-02-08,False
+PROD0000654,Instant Pot Action Figures Max Black,Toys & Games,Action Figures,Instant Pot,305.78,2021-06-25,True
+PROD0000655,GoPro Skincare Essential Silver,Beauty & Personal Care,Skincare,GoPro,64.41,2022-03-05,False
+PROD0000656,Samsung Snacks Lite Black,Grocery & Gourmet,Snacks,Samsung,78.49,2023-12-12,True
+PROD0000657,Hasbro Camping Ultra Gray,Sports & Outdoors,Camping,Hasbro,859.54,2022-02-14,True
+PROD0000658,Ninja Bedding & Linens Max Blue,Home & Kitchen,Bedding & Linens,Ninja,454.71,2022-04-11,True
+PROD0000659,Logitech Dolls Classic Black,Toys & Games,Dolls,Logitech,195.43,2022-10-24,True
+PROD0000660,Instant Pot Beverages Premium Silver,Grocery & Gourmet,Beverages,Instant Pot,8.01,2021-03-09,True
+PROD0000661,Casper Women's Clothing Essential Black,Fashion,Women's Clothing,Casper,484.8,2023-09-15,True
+PROD0000662,IKEA Textbooks Ultra Gray,Books,Textbooks,IKEA,109.16,2022-09-07,False
+PROD0000663,Bose Oral Care Ultra Black,Beauty & Personal Care,Oral Care,Bose,195.24,2021-05-14,True
+PROD0000664,LEGO Bags & Luggage Premium Blue,Fashion,Bags & Luggage,LEGO,135.61,2020-03-21,True
+PROD0000665,Ninja Headphones Classic Red,Electronics,Headphones,Ninja,2307.28,2023-05-12,True
+PROD0000666,Dyson Fitness Equipment Ultra Green,Sports & Outdoors,Fitness Equipment,Dyson,679.31,2022-09-13,True
+PROD0000667,Mattel Fragrances Classic Green,Beauty & Personal Care,Fragrances,Mattel,45.39,2024-04-20,True
+PROD0000668,HP Outdoor Gear Ultra Blue,Sports & Outdoors,Outdoor Gear,HP,1031.53,2023-04-24,True
+PROD0000669,Adidas Fragrances Pro White,Beauty & Personal Care,Fragrances,Adidas,42.27,2022-12-06,False
+PROD0000670,Amazon Basics Bags & Luggage Classic Blue,Fashion,Bags & Luggage,Amazon Basics,148.52,2020-03-20,True
+PROD0000671,GoPro Home Decor Classic Blue,Home & Kitchen,Home Decor,GoPro,160.74,2024-08-21,True
+PROD0000672,Nike Children's Books Pro Gray,Books,Children's Books,Nike,58.08,2022-12-21,False
+PROD0000673,Logitech Fragrances Lite Blue,Beauty & Personal Care,Fragrances,Logitech,231.3,2024-07-05,True
+PROD0000674,Ninja Non-Fiction Max Green,Books,Non-Fiction,Ninja,73.66,2020-06-20,True
+PROD0000675,Dyson Self-Help Premium Green,Books,Self-Help,Dyson,4.8,2020-01-15,True
+PROD0000676,Fitbit Cameras Essential Silver,Electronics,Cameras,Fitbit,525.47,2022-04-17,True
+PROD0000677,Nike Small Appliances Lite Silver,Home & Kitchen,Small Appliances,Nike,783.63,2024-10-16,False
+PROD0000678,Ninja Educational Toys Ultra Green,Toys & Games,Educational Toys,Ninja,396.76,2021-02-21,False
+PROD0000679,Casper Beverages Ultra Silver,Grocery & Gourmet,Beverages,Casper,45.61,2021-09-20,True
+PROD0000680,LG Comics & Graphic Novels Premium Black,Books,Comics & Graphic Novels,LG,128.83,2024-03-11,True
+PROD0000681,Bose Coffee & Tea Classic Red,Grocery & Gourmet,Coffee & Tea,Bose,9.82,2024-05-28,True
+PROD0000682,Adidas Headphones Pro Green,Electronics,Headphones,Adidas,2411.96,2020-07-05,True
+PROD0000683,Nike International Foods Lite White,Grocery & Gourmet,International Foods,Nike,8.87,2022-01-29,True
+PROD0000684,Cuisinart Cameras Classic Gray,Electronics,Cameras,Cuisinart,2461.35,2022-12-03,True
+PROD0000685,Fitbit Headphones Pro White,Electronics,Headphones,Fitbit,1243.51,2024-10-07,True
+PROD0000686,Logitech Skincare Classic Gray,Beauty & Personal Care,Skincare,Logitech,181.06,2021-04-19,True
+PROD0000687,Instant Pot Tablets Max Black,Electronics,Tablets,Instant Pot,1642.72,2021-07-19,False
+PROD0000688,Adidas Building Sets Max Blue,Toys & Games,Building Sets,Adidas,165.15,2020-02-01,True
+PROD0000689,Philips Bedding & Linens Classic Blue,Home & Kitchen,Bedding & Linens,Philips,872.74,2021-12-13,True
+PROD0000690,Mattel Outdoor Gear Ultra Red,Sports & Outdoors,Outdoor Gear,Mattel,1444.96,2023-03-23,True
+PROD0000691,Nike Outdoor Gear Classic Black,Sports & Outdoors,Outdoor Gear,Nike,764.29,2022-10-27,True
+PROD0000692,Logitech Action Figures Lite Blue,Toys & Games,Action Figures,Logitech,207.75,2024-07-23,True
+PROD0000693,LEGO Organic Foods Max Green,Grocery & Gourmet,Organic Foods,LEGO,39.72,2021-11-26,False
+PROD0000694,Belkin International Foods Pro Silver,Grocery & Gourmet,International Foods,Belkin,4.13,2020-05-18,False
+PROD0000695,Canon Bath & Body Lite Red,Beauty & Personal Care,Bath & Body,Canon,71.29,2021-12-24,True
+PROD0000696,Philips Outdoor Gear Premium Gray,Sports & Outdoors,Outdoor Gear,Philips,148.58,2024-08-08,True
+PROD0000697,Cuisinart Bedding & Linens Lite Silver,Home & Kitchen,Bedding & Linens,Cuisinart,218.29,2021-03-23,True
+PROD0000698,GoPro Jewelry Max Red,Fashion,Jewelry,GoPro,744.76,2024-02-18,True
+PROD0000699,Instant Pot Bath & Body Max White,Beauty & Personal Care,Bath & Body,Instant Pot,262.2,2021-02-19,True
+PROD0000700,Dell Board Games Pro Gray,Toys & Games,Board Games,Dell,47.14,2023-09-20,False
+PROD0000701,Belkin Smartphones Classic Silver,Electronics,Smartphones,Belkin,1213.5,2022-10-05,True
+PROD0000702,Dell Beverages Lite Red,Grocery & Gourmet,Beverages,Dell,73.45,2021-03-30,True
+PROD0000703,Maybelline Cameras Pro Blue,Electronics,Cameras,Maybelline,2350.04,2021-12-12,False
+PROD0000704,Amazon Basics Accessories Ultra Silver,Fashion,Accessories,Amazon Basics,561.01,2023-11-12,True
+PROD0000705,Adidas Wireless Earbuds Lite Silver,Electronics,Wireless Earbuds,Adidas,1458.81,2023-06-08,True
+PROD0000706,Ninja Bags & Luggage Ultra Blue,Fashion,Bags & Luggage,Ninja,195.81,2021-12-03,True
+PROD0000707,Nike Accessories Premium Green,Fashion,Accessories,Nike,174.74,2022-02-01,True
+PROD0000708,Levi's Self-Help Max Blue,Books,Self-Help,Levi's,30.26,2023-11-05,True
+PROD0000709,Ninja Kitchen Tools Classic Red,Home & Kitchen,Kitchen Tools,Ninja,965.88,2024-10-19,False
+PROD0000710,Logitech Makeup Max Red,Beauty & Personal Care,Makeup,Logitech,287.87,2024-07-08,True
+PROD0000711,Maybelline Accessories Essential Gray,Fashion,Accessories,Maybelline,114.5,2022-11-24,True
+PROD0000712,Ninja Pantry Staples Classic Black,Grocery & Gourmet,Pantry Staples,Ninja,45.85,2022-03-26,True
+PROD0000713,Dyson Men's Clothing Ultra Green,Fashion,Men's Clothing,Dyson,652.54,2023-07-13,True
+PROD0000714,IKEA Coffee & Tea Lite Blue,Grocery & Gourmet,Coffee & Tea,IKEA,22.26,2023-02-15,True
+PROD0000715,Nike Action Figures Essential Gray,Toys & Games,Action Figures,Nike,52.89,2023-05-25,True
+PROD0000716,Philips Watches Premium Blue,Fashion,Watches,Philips,289.25,2022-09-25,False
+PROD0000717,Mattel Home Decor Premium White,Home & Kitchen,Home Decor,Mattel,347.4,2024-11-13,True
+PROD0000718,Fitbit Dolls Ultra Green,Toys & Games,Dolls,Fitbit,246.86,2020-05-26,True
+PROD0000719,Instant Pot Shoes Premium Silver,Fashion,Shoes,Instant Pot,256.28,2023-12-25,True
+PROD0000720,KitchenAid Self-Help Essential Silver,Books,Self-Help,KitchenAid,68.96,2024-03-11,False
+PROD0000721,Bose Non-Fiction Max Gray,Books,Non-Fiction,Bose,128.71,2021-04-25,True
+PROD0000722,Bose Small Appliances Pro Black,Home & Kitchen,Small Appliances,Bose,479.47,2024-12-04,False
+PROD0000723,Dell Smartphones Essential Black,Electronics,Smartphones,Dell,1001.58,2020-07-31,True
+PROD0000724,Fitbit Men's Clothing Ultra Silver,Fashion,Men's Clothing,Fitbit,745.82,2021-04-14,True
+PROD0000725,Fitbit Cycling Classic Green,Sports & Outdoors,Cycling,Fitbit,198.35,2020-12-15,True
+PROD0000726,Belkin Tablets Essential Red,Electronics,Tablets,Belkin,2289.45,2022-08-14,True
+PROD0000727,Canon Beverages Classic Blue,Grocery & Gourmet,Beverages,Canon,44.06,2022-07-24,False
+PROD0000728,Maybelline Team Sports Essential Black,Sports & Outdoors,Team Sports,Maybelline,814.11,2022-06-23,True
+PROD0000729,Ninja Dolls Pro Black,Toys & Games,Dolls,Ninja,66.51,2022-12-07,True
+PROD0000730,Maybelline Puzzles Premium Red,Toys & Games,Puzzles,Maybelline,216.36,2024-03-27,False
+PROD0000731,Dell Fitness Equipment Lite Blue,Sports & Outdoors,Fitness Equipment,Dell,651.35,2021-04-18,True
+PROD0000732,Nike Board Games Ultra Red,Toys & Games,Board Games,Nike,353.45,2021-05-26,True
+PROD0000733,Adidas Textbooks Pro Red,Books,Textbooks,Adidas,36.21,2023-07-04,True
+PROD0000734,Fitbit Team Sports Essential Silver,Sports & Outdoors,Team Sports,Fitbit,1116.96,2022-04-25,True
+PROD0000735,LG Small Appliances Premium Red,Home & Kitchen,Small Appliances,LG,351.07,2023-06-19,False
+PROD0000736,Mattel Yoga & Pilates Lite Black,Sports & Outdoors,Yoga & Pilates,Mattel,743.07,2020-11-07,True
+PROD0000737,Amazon Basics Headphones Max Gray,Electronics,Headphones,Amazon Basics,716.05,2022-06-16,True
+PROD0000738,LG Skincare Max Silver,Beauty & Personal Care,Skincare,LG,7.37,2022-05-10,True
+PROD0000739,Levi's Pantry Staples Pro Silver,Grocery & Gourmet,Pantry Staples,Levi's,56.36,2020-06-13,True
+PROD0000740,Dell Smart Watches Classic Red,Electronics,Smart Watches,Dell,990.17,2021-01-06,True
+PROD0000741,Anker Cycling Essential Gray,Sports & Outdoors,Cycling,Anker,28.8,2021-05-24,False
+PROD0000742,HP Beverages Max Red,Grocery & Gourmet,Beverages,HP,79.57,2024-02-14,True
+PROD0000743,Adidas Fragrances Lite Silver,Beauty & Personal Care,Fragrances,Adidas,205.39,2020-11-20,True
+PROD0000744,Maybelline Furniture Max Silver,Home & Kitchen,Furniture,Maybelline,768.03,2024-12-22,True
+PROD0000745,Instant Pot Skincare Lite Black,Beauty & Personal Care,Skincare,Instant Pot,190.97,2020-12-08,True
+PROD0000746,Logitech Home Decor Pro Blue,Home & Kitchen,Home Decor,Logitech,295.49,2024-05-23,False
+PROD0000747,Dell Shoes Max Red,Fashion,Shoes,Dell,78.87,2020-07-06,True
+PROD0000748,Casper Smartphones Premium Blue,Electronics,Smartphones,Casper,1616.77,2024-06-08,True
+PROD0000749,Instant Pot Accessories Classic Green,Fashion,Accessories,Instant Pot,258.86,2023-08-13,True
+PROD0000750,Dyson Coffee & Tea Ultra Silver,Grocery & Gourmet,Coffee & Tea,Dyson,3.67,2024-01-23,True
+PROD0000751,Maybelline Fitness Equipment Classic Silver,Sports & Outdoors,Fitness Equipment,Maybelline,1062.87,2023-01-16,False
+PROD0000752,Bose Oral Care Lite Gray,Beauty & Personal Care,Oral Care,Bose,164.46,2022-08-17,True
+PROD0000753,L'Oreal Men's Clothing Lite Green,Fashion,Men's Clothing,L'Oreal,130.78,2021-06-23,True
+PROD0000754,Dell Snacks Ultra Gray,Grocery & Gourmet,Snacks,Dell,51.77,2021-01-14,True
+PROD0000755,Mattel Outdoor Play Premium Black,Toys & Games,Outdoor Play,Mattel,99.32,2023-09-10,False
+PROD0000756,GoPro Oral Care Classic White,Beauty & Personal Care,Oral Care,GoPro,150.77,2023-06-09,True
+PROD0000757,Fitbit Dolls Pro Blue,Toys & Games,Dolls,Fitbit,132.2,2023-09-11,True
+PROD0000758,Bose Headphones Max Black,Electronics,Headphones,Bose,2185.63,2022-09-21,True
+PROD0000759,LEGO Cookware Ultra Gray,Home & Kitchen,Cookware,LEGO,771.89,2022-09-30,True
+PROD0000760,Instant Pot Tablets Pro Black,Electronics,Tablets,Instant Pot,1520.79,2021-03-03,False
+PROD0000761,Logitech Home Decor Lite Blue,Home & Kitchen,Home Decor,Logitech,768.51,2024-03-02,False
+PROD0000762,Canon Outdoor Play Classic Silver,Toys & Games,Outdoor Play,Canon,28.03,2022-12-19,True
+PROD0000763,Philips Storage & Organization Max Blue,Home & Kitchen,Storage & Organization,Philips,98.13,2020-07-17,True
+PROD0000764,Adidas Oral Care Classic Gray,Beauty & Personal Care,Oral Care,Adidas,59.27,2021-05-24,True
+PROD0000765,Amazon Basics Comics & Graphic Novels Classic Silver,Books,Comics & Graphic Novels,Amazon Basics,115.88,2023-10-13,False
+PROD0000766,Bose Fiction Classic Red,Books,Fiction,Bose,119.7,2022-10-30,True
+PROD0000767,Mattel Bags & Luggage Lite Silver,Fashion,Bags & Luggage,Mattel,358.87,2023-01-31,True
+PROD0000768,Dell Dolls Essential Gray,Toys & Games,Dolls,Dell,255.13,2021-10-24,True
+PROD0000769,Dell Fragrances Premium Silver,Beauty & Personal Care,Fragrances,Dell,166.42,2022-01-07,False
+PROD0000770,Sony Organic Foods Lite Blue,Grocery & Gourmet,Organic Foods,Sony,58.65,2020-02-03,True
+PROD0000771,Philips Fitness Equipment Max Green,Sports & Outdoors,Fitness Equipment,Philips,1476.75,2021-10-06,True
+PROD0000772,L'Oreal Camping Classic White,Sports & Outdoors,Camping,L'Oreal,838.92,2020-07-12,True
+PROD0000773,LG Pantry Staples Lite Blue,Grocery & Gourmet,Pantry Staples,LG,12.8,2021-05-26,True
+PROD0000774,Apple Team Sports Classic White,Sports & Outdoors,Team Sports,Apple,860.03,2024-02-12,True
+PROD0000775,Maybelline Outdoor Play Essential Gray,Toys & Games,Outdoor Play,Maybelline,73.3,2023-12-10,True
+PROD0000776,HP Fitness Equipment Ultra Black,Sports & Outdoors,Fitness Equipment,HP,1214.43,2024-05-16,True
+PROD0000777,KitchenAid Puzzles Ultra Green,Toys & Games,Puzzles,KitchenAid,327.77,2020-09-03,True
+PROD0000778,Samsung Cameras Pro Silver,Electronics,Cameras,Samsung,772.39,2023-01-10,True
+PROD0000779,Canon Educational Toys Pro Gray,Toys & Games,Educational Toys,Canon,92.21,2024-02-07,False
+PROD0000780,LEGO International Foods Max Red,Grocery & Gourmet,International Foods,LEGO,41.37,2021-08-16,False
+PROD0000781,IKEA Women's Clothing Classic Gray,Fashion,Women's Clothing,IKEA,73.38,2020-04-10,False
+PROD0000782,Adidas Fitness Equipment Essential Gray,Sports & Outdoors,Fitness Equipment,Adidas,757.72,2020-09-24,True
+PROD0000783,Dyson International Foods Premium Blue,Grocery & Gourmet,International Foods,Dyson,40.05,2021-02-05,True
+PROD0000784,Ninja Skincare Lite Gray,Beauty & Personal Care,Skincare,Ninja,233.7,2023-03-25,True
+PROD0000785,Nike Kitchen Tools Lite White,Home & Kitchen,Kitchen Tools,Nike,511.13,2021-10-18,True
+PROD0000786,Bose Smart Watches Classic Green,Electronics,Smart Watches,Bose,2469.32,2024-07-02,False
+PROD0000787,Samsung Accessories Max White,Fashion,Accessories,Samsung,739.98,2023-11-04,True
+PROD0000788,HP Watches Pro Gray,Fashion,Watches,HP,683.39,2020-04-21,True
+PROD0000789,Anker Watches Pro Silver,Fashion,Watches,Anker,657.55,2023-11-21,True
+PROD0000790,Maybelline Cycling Max Gray,Sports & Outdoors,Cycling,Maybelline,43.89,2023-01-06,True
+PROD0000791,L'Oreal Oral Care Classic Red,Beauty & Personal Care,Oral Care,L'Oreal,225.86,2023-06-29,True
+PROD0000792,LEGO Cameras Classic Black,Electronics,Cameras,LEGO,2266.51,2021-06-07,True
+PROD0000793,Dyson Smart Watches Classic Silver,Electronics,Smart Watches,Dyson,1976.13,2020-04-18,False
+PROD0000794,Adidas Laptops Premium Green,Electronics,Laptops,Adidas,1656.03,2023-09-13,True
+PROD0000795,Philips Cookware Premium Red,Home & Kitchen,Cookware,Philips,1041.56,2021-04-18,False
+PROD0000796,Maybelline Furniture Classic Black,Home & Kitchen,Furniture,Maybelline,1040.79,2021-01-16,True
+PROD0000797,Cuisinart International Foods Pro White,Grocery & Gourmet,International Foods,Cuisinart,57.57,2022-12-20,True
+PROD0000798,Adidas Dolls Pro Silver,Toys & Games,Dolls,Adidas,299.03,2023-11-02,True
+PROD0000799,Philips Building Sets Classic Silver,Toys & Games,Building Sets,Philips,98.3,2024-07-20,True
+PROD0000800,KitchenAid Cycling Pro Blue,Sports & Outdoors,Cycling,KitchenAid,1499.93,2021-07-27,True
