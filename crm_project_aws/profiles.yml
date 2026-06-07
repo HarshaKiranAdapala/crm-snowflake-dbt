@@ -1,0 +1,13 @@
+crm_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: kahtdqn-ep00321          # Your account identifier
+      user: HARSHA1244
+      password: LA6gt8uYUppyfKd         # Make sure this is correct
+      role: ACCOUNTADMIN
+      database: CRM_ANALYTICS
+      warehouse: COMPUTE_WH
+      schema: RAW
+      threads: 4
